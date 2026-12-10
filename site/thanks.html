@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Thank You | Austin Home Lens</title>
+<meta name="description" content="Your quote request was received.">
+<meta name="theme-color" content="#F8F6F2">
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+:root{
+  --paper:#F8F6F2;
+  --linen:#F0ECE5;
+  --stone:#E2DCD2;
+  --clay:#BDB2A3;
+  --taupe:#857B6F;
+  --ink:#2B2926;
+  --olive:#767A62;
+  --serif:"Cormorant Garamond",Georgia,serif;
+  --sans:"Jost","Helvetica Neue",Arial,sans-serif;
+  --wrap:1240px;
+  --pad:clamp(20px,5vw,64px);
+  --ease:cubic-bezier(.2,.7,.2,1);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{background:var(--paper);color:var(--ink);font-family:var(--sans);font-weight:300;font-size:16px;line-height:1.7;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+.wrap{max-width:var(--wrap);margin:0 auto;padding:0 var(--pad)}
+section{padding:clamp(80px,12vw,160px) 0}
+
+/* type */
+.eyebrow{font-size:11px;letter-spacing:.28em;text-transform:uppercase;color:var(--taupe);font-weight:400}
+h1,h2,h3{font-family:var(--serif);font-weight:300;line-height:1.08;letter-spacing:-.005em}
+h1{font-size:clamp(44px,6.4vw,88px)}
+h2{font-size:clamp(36px,4.6vw,60px)}
+h3{font-size:clamp(24px,2.2vw,30px)}
+em{font-style:italic;color:var(--taupe)}
+.lead{font-size:clamp(17px,1.4vw,19px);color:#5E5750;max-width:34em}
+.section-head{display:flex;justify-content:space-between;align-items:flex-end;gap:32px;flex-wrap:wrap;margin-bottom:clamp(48px,6vw,80px)}
+.section-head h2{margin-top:18px}
+.rule{height:1px;background:var(--stone);border:0}
+
+/* buttons */
+.btn{display:inline-flex;align-items:center;gap:12px;padding:16px 30px;font-size:12px;letter-spacing:.22em;text-transform:uppercase;font-weight:400;border:1px solid var(--ink);transition:background .4s var(--ease),color .4s var(--ease),border-color .4s var(--ease)}
+.btn-dark{background:var(--ink);color:var(--paper)}
+.btn-dark:hover{background:transparent;color:var(--ink)}
+.btn-line:hover{background:var(--ink);color:var(--paper)}
+.link{font-size:12px;letter-spacing:.22em;text-transform:uppercase;border-bottom:1px solid var(--clay);padding-bottom:4px;transition:border-color .3s}
+.link:hover{border-color:var(--ink)}
+
+/* nav */
+.nav{position:fixed;inset:0 0 auto 0;z-index:50;transition:background .5s var(--ease),box-shadow .5s var(--ease)}
+.nav.scrolled{background:rgba(248,246,242,.94);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);box-shadow:0 1px 0 var(--stone)}
+.nav-inner{display:flex;align-items:center;justify-content:space-between;height:84px}
+.wordmark{font-size:13px;letter-spacing:.36em;text-transform:uppercase;font-weight:400}
+.nav-links{display:flex;gap:38px;list-style:none;align-items:center}
+.nav-links a{font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:#5E5750;transition:color .3s}
+.nav-links a:hover{color:var(--ink)}
+.nav-links .nav-book{color:var(--ink);border:1px solid var(--ink);padding:10px 20px}
+.nav-links .nav-book:hover{background:var(--ink);color:var(--paper)}
+.menu-btn{display:none;width:28px;height:18px;position:relative}
+.menu-btn span{position:absolute;left:0;right:0;height:1px;background:var(--ink);transition:transform .4s var(--ease),opacity .3s}
+.menu-btn span:nth-child(1){top:2px}.menu-btn span:nth-child(2){bottom:2px}
+.menu-open .menu-btn span:nth-child(1){transform:translateY(6px) rotate(45deg)}
+.menu-open .menu-btn span:nth-child(2){transform:translateY(-6px) rotate(-45deg)}
+.mobile-menu{position:fixed;inset:0;z-index:40;background:var(--paper);display:flex;flex-direction:column;justify-content:center;align-items:center;gap:26px;opacity:0;pointer-events:none;transition:opacity .4s var(--ease)}
+.menu-open .mobile-menu{opacity:1;pointer-events:auto}
+.mobile-menu a{font-family:var(--serif);font-size:38px;font-weight:300}
+.mobile-menu .btn{font-family:var(--sans);font-size:12px;margin-top:18px}
+
+
+.topbar{border-bottom:1px solid var(--stone);background:var(--paper)}
+.topbar .nav-inner{height:76px}
+.q-hero{padding:clamp(56px,8vw,100px) 0 clamp(32px,4vw,48px)}
+.q-hero h1{font-size:clamp(40px,5.4vw,72px);margin:18px 0 22px}
+.q-wrap{max-width:860px}
+form{padding-bottom:clamp(80px,10vw,140px)}
+fieldset{border:0;border-top:1px solid var(--ink);padding:30px 0 10px;margin-top:34px}
+legend{float:left;width:100%;font-family:var(--serif);font-size:clamp(24px,2.2vw,30px);font-weight:300;margin-bottom:6px}
+legend span{font-family:var(--sans);font-size:11px;letter-spacing:.24em;text-transform:uppercase;color:var(--taupe);margin-right:14px;vertical-align:middle}
+.hint{clear:both;font-size:14px;color:var(--taupe);margin-bottom:20px}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:20px 28px;clear:both}
+.field{display:flex;flex-direction:column;gap:8px;margin-bottom:22px}
+.field.full{grid-column:1/-1}
+label.l{font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:#5E5750;font-weight:400}
+label.l i{font-style:normal;color:var(--taupe);letter-spacing:.06em;text-transform:none;font-size:12px}
+input[type=text],input[type=email],input[type=tel],input[type=date],select,textarea{font:inherit;font-size:16px;color:var(--ink);background:#fff;border:1px solid var(--stone);border-radius:0;padding:14px 16px;width:100%;transition:border-color .3s;-webkit-appearance:none;appearance:none}
+select{background:#fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8'%3E%3Cpath d='M1 1l5 5 5-5' fill='none' stroke='%23857B6F' stroke-width='1.4'/%3E%3C/svg%3E") no-repeat right 16px center;padding-right:40px}
+textarea{min-height:130px;resize:vertical;line-height:1.6}
+input:focus,select:focus,textarea:focus{outline:none;border-color:var(--ink)}
+.chips{display:flex;flex-wrap:wrap;gap:10px;clear:both;margin-bottom:22px}
+.chip input{position:absolute;opacity:0;pointer-events:none}
+.chip span{display:inline-block;padding:11px 18px;border:1px solid var(--stone);background:#fff;font-size:14px;cursor:pointer;transition:all .3s var(--ease)}
+.chip input:checked+span{background:var(--ink);color:var(--paper);border-color:var(--ink)}
+.chip input:focus-visible+span{outline:2px solid var(--olive);outline-offset:2px}
+.check{display:flex;gap:10px;align-items:center;font-size:14px;color:#5E5750}
+.check input{width:16px;height:16px;accent-color:var(--ink)}
+.submit-row{display:flex;gap:24px;align-items:center;flex-wrap:wrap;border-top:1px solid var(--ink);padding-top:34px;margin-top:20px}
+.submit-row p{font-size:14px;color:var(--taupe);max-width:30em}
+.hp{position:absolute;left:-9999px}
+@media (max-width:700px){.row{grid-template-columns:1fr;gap:0}}
+</style>
+</head>
+<body>
+<header class="topbar"><div class="wrap nav-inner"><a href="/" class="wordmark">Austin Home Lens</a><a href="/#creators" class="link">← Back to site</a></div></header>
+<main>
+<div class="wrap q-wrap" style="min-height:70vh;display:flex;flex-direction:column;justify-content:center">
+  <p class="eyebrow">Request received</p>
+  <h1 style="font-size:clamp(40px,5.4vw,72px);margin:18px 0 22px">Thank <em>you.</em></h1>
+  <p class="lead" style="margin-bottom:40px">I've got your details and will reply with a custom quote within 24 hours. If it's urgent, email <a class="link" href="mailto:austinhomelens@gmail.com">austinhomelens@gmail.com</a>.</p>
+  <div><a href="/" class="btn btn-dark">Back to Austin Home Lens</a></div>
+</div>
+</main>
+</body>
+</html>

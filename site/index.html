@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Austin Home Lens | Real Estate Photography &amp; Video, Austin TX</title>
-<meta name="description" content="Real estate photography, cinematic video and drone aerials for Austin agents. Edited and delivered within 24 hours. Book online.">
+<meta name="description" content="Zillow Certified real estate photography, cinematic video and drone aerials for Austin agents. Edited and delivered within 24 hours. Book online.">
 <meta property="og:title" content="Austin Home Lens — Real Estate Photography, Austin TX">
 <meta property="og:description" content="Quiet, considered photography and video for Austin listings. Delivered in 24 hours.">
 <meta property="og:image" content="images/kitchen-front.jpg">
@@ -132,6 +132,24 @@ em{font-style:italic;color:var(--taupe)}
 .listing h4{font-family:var(--serif);font-weight:400;font-size:22px;line-height:1.2}
 .listing p{font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:var(--taupe);margin-top:4px}
 
+/* zillow badge */
+.zbadge{display:inline-flex;align-items:center;gap:12px;padding:10px 18px 10px 12px;margin-bottom:26px;border:1px solid var(--clay);border-radius:999px;background:var(--paper);font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:var(--ink)}
+.zbadge .zmark{width:26px;height:26px;border-radius:50%;background:#006AFF;display:flex;align-items:center;justify-content:center;flex:none}
+.zbadge .zmark svg{width:13px;height:13px;fill:none;stroke:#fff;stroke-width:2.6;stroke-linecap:round;stroke-linejoin:round}
+.zbadge b{font-weight:500}
+.cert-strip{display:flex;align-items:center;justify-content:center;gap:14px;margin-top:28px;font-size:12px;letter-spacing:.22em;text-transform:uppercase;color:var(--ink)}
+.cert-strip .zmark{width:22px;height:22px;border-radius:50%;background:#006AFF;display:flex;align-items:center;justify-content:center}
+.cert-strip .zmark svg{width:11px;height:11px;fill:none;stroke:#fff;stroke-width:2.6;stroke-linecap:round;stroke-linejoin:round}
+
+.creators{background:var(--stone)}
+.creators-grid{display:grid;grid-template-columns:1.2fr 1fr;gap:clamp(40px,6vw,96px);align-items:center}
+.creators h2{margin:18px 0 24px}
+.creators h2 em{color:var(--olive)}
+.creators .lead{color:#4E4842;margin-bottom:40px}
+.creators ul{list-style:none;border-top:1px solid rgba(43,41,38,.22)}
+.creators li{display:flex;justify-content:space-between;gap:20px;padding:18px 0;border-bottom:1px solid rgba(43,41,38,.22);font-family:var(--serif);font-size:clamp(20px,1.8vw,24px);font-weight:300}
+.creators li span{font-family:var(--sans);font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:#6E665C;align-self:center}
+
 /* video */
 .videos{background:var(--linen)}
 .video-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:clamp(16px,2vw,28px)}
@@ -258,6 +276,7 @@ footer{padding:80px 0 40px}
   .video-grid{grid-template-columns:repeat(2,1fr)}
   .steps{grid-template-columns:1fr}
   .about-grid{grid-template-columns:1fr}
+  .creators-grid{grid-template-columns:1fr}
   .about-img{max-width:none;aspect-ratio:4/4.6}
   .foot-grid{grid-template-columns:1fr}
   .lb-prev,.lb-next{top:auto;bottom:12px;transform:none}
@@ -275,6 +294,7 @@ footer{padding:80px 0 40px}
       <li><a href="#portfolio">Portfolio</a></li>
       <li><a href="#videos">Video</a></li>
       <li><a href="#pricing">Pricing</a></li>
+      <li><a href="#creators">Creators</a></li>
       <li><a href="#about">About</a></li>
       <li><a href="https://austinhomelens.aryeo.com/portal" target="_blank" rel="noopener" class="nav-book">Book a Shoot</a></li>
     </ul>
@@ -286,6 +306,7 @@ footer{padding:80px 0 40px}
   <a href="#portfolio">Portfolio</a>
   <a href="#videos">Video</a>
   <a href="#pricing">Pricing</a>
+  <a href="#creators">Creators</a>
   <a href="#about">About</a>
   <a href="https://austinhomelens.aryeo.com/portal" target="_blank" rel="noopener" class="btn btn-dark">Book a Shoot</a>
 </nav>
@@ -297,6 +318,7 @@ footer{padding:80px 0 40px}
   <div class="wrap">
     <div class="hero-grid">
       <div class="hero-copy">
+        <div class="zbadge"><span class="zmark"><svg viewBox="0 0 16 16"><path d="M3 8.5l3.2 3L13 4.5"/></svg></span><span><b>Zillow Certified</b> Photographer</span></div>
         <p class="eyebrow">Real Estate Photography &amp; Film — Austin, Texas</p>
         <h1>Homes, seen<br>the way they <em>feel</em>.</h1>
         <p class="lead">Calm, light-filled photography, cinematic video and drone aerials for Austin agents. Edited by hand and in your portal within 24 hours.</p>
@@ -324,6 +346,7 @@ footer{padding:80px 0 40px}
     <span class="eyebrow">Trusted by agents at</span>
     <span>Keller Williams</span><span>Compass</span><span>eXp Realty</span><span>RE/MAX</span><span>Douglas Elliman</span><span>ERA Experts</span><span>Sprout Realty</span><span>Thrive Realty</span>
   </div>
+  <div class="cert-strip"><span class="zmark"><svg viewBox="0 0 16 16"><path d="M3 8.5l3.2 3L13 4.5"/></svg></span>Zillow Certified Photographer · FAA-Certified Drone Pilot</div>
 </div>
 
 <!-- STATEMENT -->
@@ -518,6 +541,27 @@ footer{padding:80px 0 40px}
   </div>
 </section>
 
+<!-- CREATORS -->
+<section class="creators" id="creators">
+  <div class="wrap">
+    <div class="creators-grid">
+      <div class="reveal">
+        <p class="eyebrow">Creators, Influencers &amp; Brands</p>
+        <h2>Not a realtor, but need <em>content made?</em></h2>
+        <p class="lead">Reels, TikToks, YouTube, product shots, events and brand shoots. The same eye for light and detail, pointed at whatever you're building. Tell me what you have in mind and I'll send a custom quote.</p>
+        <a href="quote.html" class="btn btn-dark">Get a Custom Quote →</a>
+      </div>
+      <ul class="reveal">
+        <li>Short-form reels &amp; TikToks <span>Vertical</span></li>
+        <li>Brand &amp; product content <span>Photo + Video</span></li>
+        <li>FPV &amp; drone footage <span>Aerial</span></li>
+        <li>Events &amp; launches <span>Coverage</span></li>
+        <li>Lifestyle &amp; portraits <span>Photo</span></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
 <!-- PROCESS -->
 <section id="process">
   <div class="wrap">
@@ -606,7 +650,7 @@ footer{padding:80px 0 40px}
       <div class="plan">
         <p class="eyebrow">Media</p>
         <h3>Video Only</h3>
-        <div class="plan-price"><sup>$</sup>250</div>
+        <div class="plan-price"><sup>$</sup>350</div>
         <p class="plan-note">Flat rate</p>
         <ul>
           <li>Listing video with sound</li>
@@ -647,7 +691,7 @@ footer{padding:80px 0 40px}
       <div class="about-copy reveal">
         <p class="eyebrow">Behind the Lens</p>
         <h2>Meet Tomas <em>Montano</em></h2>
-        <p>I'm the owner of Austin Home Lens, a local real estate photography and media company here in Austin. I started it because I believe great photography changes outcomes for agents and their clients.</p>
+        <p>I'm the owner of Austin Home Lens and a <strong>Zillow Certified Photographer</strong>, running a local real estate photography and media company here in Austin. I started it because I believe great photography changes outcomes for agents and their clients.</p>
         <p>My background is in sales and marketing, so I know how much strong visuals matter when you're marketing a home. My goal is to give every agent clean, professional photography, video and drone media that gets their listing noticed, from the first scroll to the signed contract.</p>
         <p class="pull">“Strong visuals aren't a luxury in today's market. They're the difference between a listing that sits and one that sells.”</p>
         <div class="sig">
@@ -681,7 +725,7 @@ footer{padding:80px 0 40px}
     <div class="foot-grid">
       <div>
         <a href="#top" class="wordmark">Austin Home Lens</a>
-        <p>Real estate photography, video and aerials for Austin and the surrounding area.</p>
+        <p>Real estate photography, video and aerials for Austin and the surrounding area. Zillow Certified Photographer.</p>
       </div>
       <div class="foot-col">
         <h5>Services</h5>
@@ -689,7 +733,7 @@ footer{padding:80px 0 40px}
       </div>
       <div class="foot-col">
         <h5>Explore</h5>
-        <a href="#portfolio">Portfolio</a><a href="#videos">Video</a><a href="#pricing">Pricing</a><a href="#about">About Tomas</a><a href="https://austinhomelens.aryeo.com/portal" target="_blank" rel="noopener">Client Portal</a>
+        <a href="#portfolio">Portfolio</a><a href="#videos">Video</a><a href="#pricing">Pricing</a><a href="#creators">Creators &amp; Brands</a><a href="quote.html">Custom Quote</a><a href="#about">About Tomas</a><a href="https://austinhomelens.aryeo.com/portal" target="_blank" rel="noopener">Client Portal</a>
       </div>
       <div class="foot-col">
         <h5>Contact</h5>

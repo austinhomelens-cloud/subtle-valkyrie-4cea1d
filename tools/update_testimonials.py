@@ -10,7 +10,7 @@ if not reviews:
 idx = root/'site/index.html'; s = idx.read_text()
 cards = ''.join(f'''      <div class="quote">
         <blockquote>{html.escape(r["text"])}</blockquote>
-        <cite>{html.escape(r["name"])}<span>{html.escape(r.get("brokerage") or ("Google review" if r.get("source")=="google" else "Verified client"))}</span></cite>
+        <cite>{html.escape(r["name"])}<span>{"★"*int(r.get("rating",5))} · {html.escape(r.get("brokerage") or ("Google review" if r.get("source")=="google" else "Verified client"))}</span></cite>
       </div>
 ''' for r in reviews)
 new, n = re.subn(r'(<!-- TESTIMONIALS:START -->\n).*?(\s*<!-- TESTIMONIALS:END -->)', lambda m: m.group(1)+cards.rstrip('\n')+m.group(2), s, flags=re.S)

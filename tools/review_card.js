@@ -3,7 +3,7 @@
 const {chromium}=require('playwright');const fs=require('fs');const path=require('path');
 const root=path.join(__dirname,'..');const list=JSON.parse(fs.readFileSync(path.join(root,'reviews/reviews.json'),'utf8'));
 const esc=s=>String(s||'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
-const page=r=>{const n=r.text.length;const fs_=n<120?64:n<220?54:n<360?44:n<520?37:31;
+const page=r=>{const n=r.text.length;const fs_=n<120?76:n<220?66:n<360?56:n<520?46:38;
 return `<!DOCTYPE html><html><head><link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;1,300;1,400&family=Jost:wght@300;400&display=swap" rel="stylesheet"><style>
 *{margin:0;box-sizing:border-box}body{width:1080px;height:1350px;background:#F8F6F2;font-family:Jost;color:#2B2926;display:flex;flex-direction:column;padding:110px 100px 90px}
 .q{font-family:'Cormorant Garamond';font-size:220px;line-height:.6;color:#BDB2A3;height:110px}
@@ -13,7 +13,7 @@ return `<!DOCTYPE html><html><head><link href="https://fonts.googleapis.com/css2
 .foot{display:flex;justify-content:space-between;align-items:center;border-top:1px solid #BDB2A3;padding-top:34px;margin-top:50px;font-size:20px;letter-spacing:.36em;text-transform:uppercase}
 .foot b{font-weight:300;letter-spacing:.12em;font-size:34px}</style></head><body>
 <div class="q">“</div><div class="stars">${'★'.repeat(r.rating||5)}</div><div class="t">${esc(r.text)}</div>
-<div class="who">${esc(r.name)}${r.brokerage?`<span>${esc(r.brokerage)}</span>`:''}</div>
+<div class="who">${esc(r.name)}<span>${esc(r.brokerage||(r.source==="google"?"Google review":"Verified client"))}</span></div>
 <div class="foot"><span>Austin Home Lens</span><b>AHL</b></div></body></html>`};
 (async()=>{const b=await chromium.launch();let made=0;
 for(const r of list){const out=path.join(root,'reviews/cards',r.id+'.png');if(fs.existsSync(out))continue;

@@ -1,1 +1,7 @@
-[]
+[
+  {"id":"google-cassandra-m","name":"Cassandra M.","brokerage":"","rating":5,"text":"I can't say enough good things about this company and its leadership! Professional from beginning to end, collaborative, kind, and exceptional service. The product is simply amazing and you won't be disappointed!","source":"google","date":"2026-09-10","show_on_site":true},
+  {"id":"google-zachary","name":"Zachary","brokerage":"","rating":5,"text":"Austin Home Lens does incredible work, and it's consistently top-notch. If you want someone you can trust to make your properties look their best, they're the real deal. 10/10","source":"google","date":"2026-04-09","show_on_site":true},
+  {"id":"google-lacey-p","name":"Lacey P.","brokerage":"","rating":5,"text":"I cannot say enough great things about Tomas! He was incredibly professional and truly went above and beyond…","excerpt":true,"source":"google","date":"2026-02-26","show_on_site":true},
+  {"id":"google-david-s","name":"David S.","brokerage":"","rating":5,"text":"Highly recommend! Austin Home Lens did an awesome job. The photos turned out incredible. Super easy to work with and everything looked sharp and professional.","source":"google","date":"2026-02-25","show_on_site":true},
+  {"id":"google-eve-h","name":"Eve H.","brokerage":"","rating":5,"text":"Austin Home Lens is the best! Tomas is so easy to work with and he has a great turn around time with his photos. I will be using him for my listings in the future!","source":"google","date":"2026-01-29","show_on_site":true}
+]

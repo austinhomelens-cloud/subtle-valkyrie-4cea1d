@@ -134,23 +134,24 @@ em{font-style:italic;color:var(--taupe)}
 
 /* video */
 .videos{background:var(--linen)}
-.video-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:clamp(18px,2.4vw,32px)}
-.video-grid .vid:first-child{grid-column:1/-1}
-.vid-frame{position:relative;aspect-ratio:16/9;background:#E9E4DC;overflow:hidden}
+.video-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:clamp(16px,2vw,28px)}
+.vid-frame{position:relative;aspect-ratio:9/16;background:#E9E4DC;overflow:hidden}
 .vid-frame>img{width:100%;height:100%;object-fit:cover;transition:transform 1.4s var(--ease)}
 .vid-frame video,.vid-frame iframe{position:absolute;inset:0;width:100%;height:100%;border:0;background:#000;object-fit:contain}
 .vid-play{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;width:100%;background:rgba(43,41,38,.08);transition:background .5s var(--ease)}
 .vid-play:hover{background:rgba(43,41,38,.18)}
 .vid-play:hover+img,.vid-frame:hover>img{transform:scale(1.03)}
-.play-dot{width:84px;height:84px;border-radius:50%;background:rgba(248,246,242,.92);display:flex;align-items:center;justify-content:center;transition:transform .5s var(--ease)}
+.play-dot{width:68px;height:68px;border-radius:50%;background:rgba(248,246,242,.92);display:flex;align-items:center;justify-content:center;transition:transform .5s var(--ease)}
 .vid-play:hover .play-dot{transform:scale(1.08)}
 .play-dot svg{width:18px;height:18px;margin-left:4px;fill:var(--ink)}
-.vid-meta{display:flex;justify-content:space-between;gap:20px;align-items:baseline;padding-top:16px;flex-wrap:wrap}
-.vid-meta h4{font-family:var(--serif);font-weight:400;font-size:22px}
+.vid-meta{display:flex;flex-direction:column;gap:4px;padding-top:14px}
+.vid-meta h4{font-family:var(--serif);font-weight:400;font-size:21px;line-height:1.2}
 .vid-meta span{font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--taupe)}
 .vid-title{position:absolute;inset:0;display:flex;align-items:flex-end;padding:24px 28px;font-family:var(--serif);font-size:clamp(26px,3vw,40px);font-weight:300;color:var(--taupe);background:linear-gradient(135deg,#EFEAE2,#E2DCD2)}
 .vid-play{z-index:2}
 .vid-error{position:absolute;inset:0;display:flex;flex-direction:column;gap:14px;align-items:center;justify-content:center;text-align:center;padding:24px;background:var(--linen);font-size:15px;color:#5E5750}
+
+@media (max-width:1024px){.video-grid{grid-template-columns:repeat(2,1fr)}}
 
 /* process */
 .steps{display:grid;grid-template-columns:repeat(4,1fr);gap:clamp(24px,3vw,48px)}
@@ -254,7 +255,7 @@ footer{padding:80px 0 40px}
   .gallery .g.full{grid-column:1/-1;aspect-ratio:4/3!important}
   .gallery .g.arch-top{aspect-ratio:4/5!important}
   .listing-grid{grid-template-columns:1fr}
-  .video-grid{grid-template-columns:1fr}
+  .video-grid{grid-template-columns:repeat(2,1fr)}
   .steps{grid-template-columns:1fr}
   .about-grid{grid-template-columns:1fr}
   .about-img{max-width:none;aspect-ratio:4/4.6}
@@ -442,7 +443,7 @@ footer{padding:80px 0 40px}
      - Nothing loads until a visitor taps play, so the page stays fast.
      - data-video can be EITHER:
          1) an MP4 file in the /videos folder, e.g. "videos/1711-singleton.mp4"
-            (export as MP4 / H.264, 1080p — NOT .MOV), or
+            (export as MP4 / H.264 — NOT .MOV; poster image = same name .jpg), or
          2) a YouTube or Vimeo link, e.g. "https://youtu.be/XXXXXXXX" or "https://vimeo.com/123456789"
      - If a video can't play, visitors see a "Watch in portal" message instead of a broken player.
 -->
@@ -451,31 +452,66 @@ footer{padding:80px 0 40px}
     <div class="section-head reveal">
       <div>
         <p class="eyebrow">Film</p>
-        <h2>Property Videos</h2>
+        <h2>Video &amp; Reels</h2>
       </div>
-      <p class="lead">Video listings draw far more inquiries than photos alone. Each one is edited, scored and delivered ready for MLS, Instagram and your listing site.</p>
+      <p class="lead">Vertical, scroll-stopping video for listings, builders and local brands. Each one is edited, scored and delivered ready for Instagram, TikTok and your listing site.</p>
     </div>
     <div class="video-grid reveal">
       <div class="vid">
-        <div class="vid-frame" data-video="videos/3320-desert-shade.mp4">
-          <button class="vid-play" aria-label="Play video: 3320 Desert Shade Bnd"><span class="play-dot"><svg viewBox="0 0 16 18"><path d="M0 0l16 9-16 9z"/></svg></span></button>
-          <img loading="lazy" src="https://cdn.aryeo.com/listings/3320-desert-shade-bnd-leander-tx-78641-22919939/resized/large/large-019cfecd-ce55-72a9-a995-4dfe63204224.jpeg" alt="">
+        <div class="vid-frame" data-video="videos/perry-homes.mp4">
+          <button class="vid-play" aria-label="Play video: Perry Homes"><span class="play-dot"><svg viewBox="0 0 16 18"><path d="M0 0l16 9-16 9z"/></svg></span></button>
+          <img loading="lazy" width="720" height="1280" src="videos/perry-homes.jpg" alt="Perry Homes">
         </div>
-        <div class="vid-meta"><h4>3320 Desert Shade Bnd</h4><span>Featured · Leander</span></div>
+        <div class="vid-meta"><h4>Perry Homes</h4><span>Builder · Model Home</span></div>
       </div>
       <div class="vid">
-        <div class="vid-frame" data-video="videos/7907-tisdale.mp4">
-          <button class="vid-play" aria-label="Play video: 7907 Tisdale Dr"><span class="play-dot"><svg viewBox="0 0 16 18"><path d="M0 0l16 9-16 9z"/></svg></span></button>
-          <div class="vid-title">7907 Tisdale Dr</div>
+        <div class="vid-frame" data-video="videos/inoct2002.mp4">
+          <button class="vid-play" aria-label="Play video: Modern Residence"><span class="play-dot"><svg viewBox="0 0 16 18"><path d="M0 0l16 9-16 9z"/></svg></span></button>
+          <img loading="lazy" width="720" height="1280" src="videos/inoct2002.jpg" alt="Modern Residence">
         </div>
-        <div class="vid-meta"><h4>7907 Tisdale Dr</h4><span>Austin 78757</span></div>
+        <div class="vid-meta"><h4>Modern Residence</h4><span>FPV Drone · Austin</span></div>
       </div>
       <div class="vid">
-        <div class="vid-frame" data-video="videos/5104-stone-gate-drone.mp4">
-          <button class="vid-play" aria-label="Play video: 5104 Stone Gate Dr drone"><span class="play-dot"><svg viewBox="0 0 16 18"><path d="M0 0l16 9-16 9z"/></svg></span></button>
-          <img loading="lazy" src="https://cdn.aryeo.com/listings/5104-stone-gate-dr-austin-tx-78721-24250751/resized/large/large-019dd410-ee5b-70c6-af97-895a5696bb8a.jpeg" alt="">
+        <div class="vid-frame" data-video="videos/500-municipal.mp4">
+          <button class="vid-play" aria-label="Play video: 500 Municipal Dr"><span class="play-dot"><svg viewBox="0 0 16 18"><path d="M0 0l16 9-16 9z"/></svg></span></button>
+          <img loading="lazy" width="720" height="1280" src="videos/500-municipal.jpg" alt="500 Municipal Dr">
         </div>
-        <div class="vid-meta"><h4>5104 Stone Gate Dr</h4><span>Drone · Austin</span></div>
+        <div class="vid-meta"><h4>500 Municipal Dr</h4><span>Agent Walkthrough</span></div>
+      </div>
+      <div class="vid">
+        <div class="vid-frame" data-video="videos/bca87091.mp4">
+          <button class="vid-play" aria-label="Play video: Model Home Feature"><span class="play-dot"><svg viewBox="0 0 16 18"><path d="M0 0l16 9-16 9z"/></svg></span></button>
+          <img loading="lazy" width="720" height="1280" src="videos/bca87091.jpg" alt="Model Home Feature">
+        </div>
+        <div class="vid-meta"><h4>Model Home Feature</h4><span>Builder · Agent-Led</span></div>
+      </div>
+      <div class="vid">
+        <div class="vid-frame" data-video="videos/austin-sunset.mp4">
+          <button class="vid-play" aria-label="Play video: Lady Bird Lake at Dusk"><span class="play-dot"><svg viewBox="0 0 16 18"><path d="M0 0l16 9-16 9z"/></svg></span></button>
+          <img loading="lazy" width="720" height="1280" src="videos/austin-sunset.jpg" alt="Lady Bird Lake at Dusk">
+        </div>
+        <div class="vid-meta"><h4>Lady Bird Lake at Dusk</h4><span>Drone · Downtown Austin</span></div>
+      </div>
+      <div class="vid">
+        <div class="vid-frame" data-video="videos/airstrike-hvac.mp4">
+          <button class="vid-play" aria-label="Play video: Airstrike HVAC"><span class="play-dot"><svg viewBox="0 0 16 18"><path d="M0 0l16 9-16 9z"/></svg></span></button>
+          <img loading="lazy" width="720" height="1280" src="videos/airstrike-hvac.jpg" alt="Airstrike HVAC">
+        </div>
+        <div class="vid-meta"><h4>Airstrike HVAC</h4><span>Local Business</span></div>
+      </div>
+      <div class="vid">
+        <div class="vid-frame" data-video="videos/airstrike-bastrop.mp4">
+          <button class="vid-play" aria-label="Play video: Airstrike, Bastrop"><span class="play-dot"><svg viewBox="0 0 16 18"><path d="M0 0l16 9-16 9z"/></svg></span></button>
+          <img loading="lazy" width="720" height="1280" src="videos/airstrike-bastrop.jpg" alt="Airstrike, Bastrop">
+        </div>
+        <div class="vid-meta"><h4>Airstrike, Bastrop</h4><span>FPV · Commercial Build</span></div>
+      </div>
+      <div class="vid">
+        <div class="vid-frame" data-video="videos/wbre-christmas.mp4">
+          <button class="vid-play" aria-label="Play video: WBRE Holiday Party"><span class="play-dot"><svg viewBox="0 0 16 18"><path d="M0 0l16 9-16 9z"/></svg></span></button>
+          <img loading="lazy" width="720" height="1280" src="videos/wbre-christmas.jpg" alt="WBRE Holiday Party">
+        </div>
+        <div class="vid-meta"><h4>WBRE Holiday Party</h4><span>Event</span></div>
       </div>
     </div>
     <p class="price-foot reveal"><a href="https://austinhomelens.aryeo.com/portal" target="_blank" rel="noopener">More listing videos in the portal →</a></p>

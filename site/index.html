@@ -1,0 +1,781 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Austin Home Lens | Real Estate Photography &amp; Video, Austin TX</title>
+<meta name="description" content="Real estate photography, cinematic video and drone aerials for Austin agents. Edited and delivered within 24 hours. Book online.">
+<meta property="og:title" content="Austin Home Lens — Real Estate Photography, Austin TX">
+<meta property="og:description" content="Quiet, considered photography and video for Austin listings. Delivered in 24 hours.">
+<meta property="og:image" content="images/lounge-columns.jpg">
+<meta name="theme-color" content="#F8F6F2">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="images/lounge-columns.jpg">
+<style>
+:root{
+  --paper:#F8F6F2;
+  --linen:#F0ECE5;
+  --stone:#E2DCD2;
+  --clay:#BDB2A3;
+  --taupe:#857B6F;
+  --ink:#2B2926;
+  --olive:#767A62;
+  --serif:"Cormorant Garamond",Georgia,serif;
+  --sans:"Jost","Helvetica Neue",Arial,sans-serif;
+  --wrap:1240px;
+  --pad:clamp(20px,5vw,64px);
+  --ease:cubic-bezier(.2,.7,.2,1);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{background:var(--paper);color:var(--ink);font-family:var(--sans);font-weight:300;font-size:16px;line-height:1.7;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+.wrap{max-width:var(--wrap);margin:0 auto;padding:0 var(--pad)}
+section{padding:clamp(80px,12vw,160px) 0}
+
+/* type */
+.eyebrow{font-size:11px;letter-spacing:.28em;text-transform:uppercase;color:var(--taupe);font-weight:400}
+h1,h2,h3{font-family:var(--serif);font-weight:300;line-height:1.08;letter-spacing:-.005em}
+h1{font-size:clamp(44px,6.4vw,88px)}
+h2{font-size:clamp(36px,4.6vw,60px)}
+h3{font-size:clamp(24px,2.2vw,30px)}
+em{font-style:italic;color:var(--taupe)}
+.lead{font-size:clamp(17px,1.4vw,19px);color:#5E5750;max-width:34em}
+.section-head{display:flex;justify-content:space-between;align-items:flex-end;gap:32px;flex-wrap:wrap;margin-bottom:clamp(48px,6vw,80px)}
+.section-head h2{margin-top:18px}
+.rule{height:1px;background:var(--stone);border:0}
+
+/* buttons */
+.btn{display:inline-flex;align-items:center;gap:12px;padding:16px 30px;font-size:12px;letter-spacing:.22em;text-transform:uppercase;font-weight:400;border:1px solid var(--ink);transition:background .4s var(--ease),color .4s var(--ease),border-color .4s var(--ease)}
+.btn-dark{background:var(--ink);color:var(--paper)}
+.btn-dark:hover{background:transparent;color:var(--ink)}
+.btn-line:hover{background:var(--ink);color:var(--paper)}
+.link{font-size:12px;letter-spacing:.22em;text-transform:uppercase;border-bottom:1px solid var(--clay);padding-bottom:4px;transition:border-color .3s}
+.link:hover{border-color:var(--ink)}
+
+/* nav */
+.nav{position:fixed;inset:0 0 auto 0;z-index:50;transition:background .5s var(--ease),box-shadow .5s var(--ease)}
+.nav.scrolled{background:rgba(248,246,242,.94);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);box-shadow:0 1px 0 var(--stone)}
+.nav-inner{display:flex;align-items:center;justify-content:space-between;height:84px}
+.wordmark{font-size:13px;letter-spacing:.36em;text-transform:uppercase;font-weight:400}
+.nav-links{display:flex;gap:38px;list-style:none;align-items:center}
+.nav-links a{font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:#5E5750;transition:color .3s}
+.nav-links a:hover{color:var(--ink)}
+.nav-links .nav-book{color:var(--ink);border:1px solid var(--ink);padding:10px 20px}
+.nav-links .nav-book:hover{background:var(--ink);color:var(--paper)}
+.menu-btn{display:none;width:28px;height:18px;position:relative}
+.menu-btn span{position:absolute;left:0;right:0;height:1px;background:var(--ink);transition:transform .4s var(--ease),opacity .3s}
+.menu-btn span:nth-child(1){top:2px}.menu-btn span:nth-child(2){bottom:2px}
+.menu-open .menu-btn span:nth-child(1){transform:translateY(6px) rotate(45deg)}
+.menu-open .menu-btn span:nth-child(2){transform:translateY(-6px) rotate(-45deg)}
+.mobile-menu{position:fixed;inset:0;z-index:40;background:var(--paper);display:flex;flex-direction:column;justify-content:center;align-items:center;gap:26px;opacity:0;pointer-events:none;transition:opacity .4s var(--ease)}
+.menu-open .mobile-menu{opacity:1;pointer-events:auto}
+.mobile-menu a{font-family:var(--serif);font-size:38px;font-weight:300}
+.mobile-menu .btn{font-family:var(--sans);font-size:12px;margin-top:18px}
+
+/* hero */
+.hero{padding:clamp(120px,16vh,170px) 0 clamp(60px,8vw,110px)}
+.hero-grid{display:grid;grid-template-columns:1fr 1.05fr;gap:clamp(40px,6vw,96px);align-items:end}
+.hero-copy .eyebrow{margin-bottom:28px}
+.hero-copy h1{margin-bottom:30px}
+.hero-copy .lead{margin-bottom:44px}
+.hero-actions{display:flex;gap:28px;align-items:center;flex-wrap:wrap}
+.arch{border-radius:999px 999px 0 0;overflow:hidden;background:var(--linen)}
+.arch img{width:100%;height:100%;object-fit:cover}
+.hero-img{aspect-ratio:4/5;max-height:78vh;width:100%}
+.hero-img img{animation:settle 2.4s var(--ease) both}
+@keyframes settle{from{transform:scale(1.06);opacity:0}to{transform:scale(1);opacity:1}}
+
+/* stats */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid var(--stone);border-bottom:1px solid var(--stone)}
+.stat{padding:34px 10px;text-align:center}
+.stat+.stat{border-left:1px solid var(--stone)}
+.stat-num{font-family:var(--serif);font-size:clamp(34px,3.6vw,48px);font-weight:300;line-height:1}
+.stat-label{margin-top:10px;font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:var(--taupe)}
+.brokers{padding:44px 0 0;display:flex;flex-wrap:wrap;justify-content:center;gap:14px 44px;align-items:center}
+.brokers .eyebrow{width:100%;text-align:center;margin-bottom:8px}
+.brokers span:not(.eyebrow){font-size:13px;letter-spacing:.24em;text-transform:uppercase;color:var(--clay);font-weight:400}
+
+/* statement */
+.statement{padding-top:clamp(60px,8vw,100px)}
+.statement p{font-family:var(--serif);font-weight:300;font-size:clamp(28px,3.4vw,46px);line-height:1.3;max-width:20em;margin:0 auto;text-align:center}
+
+/* services */
+.services{background:var(--linen)}
+.svc-grid{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--stone)}
+.svc{padding:44px 40px 52px 0;border-bottom:1px solid var(--stone)}
+.svc:not(:nth-child(3n+1)){padding-left:40px;border-left:1px solid var(--stone)}
+.svc-num{font-family:var(--serif);font-size:15px;color:var(--taupe);font-style:italic;margin-bottom:26px}
+.svc h3{margin-bottom:14px}
+.svc p{color:#5E5750;font-size:15px}
+.svc-tag{display:inline-block;margin-top:22px;font-size:10.5px;letter-spacing:.22em;text-transform:uppercase;color:var(--olive)}
+
+/* portfolio */
+.feature-label{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;margin-bottom:22px}
+.feature-label h3{font-size:clamp(22px,2vw,28px)}
+.gallery{display:grid;grid-template-columns:repeat(12,1fr);gap:clamp(10px,1.4vw,18px)}
+.g{position:relative;overflow:hidden;background:var(--linen);cursor:zoom-in;display:block;width:100%}
+.g img{width:100%;height:100%;object-fit:cover;transition:transform 1.4s var(--ease)}
+.g:hover img{transform:scale(1.035)}
+.g figcaption{position:absolute;left:0;right:0;bottom:0;padding:40px 18px 14px;font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:#fff;background:linear-gradient(transparent,rgba(30,28,26,.45));opacity:0;transition:opacity .5s var(--ease);text-align:left}
+.g:hover figcaption,.g:focus-visible figcaption{opacity:1}
+.c7{grid-column:span 7}.c5{grid-column:span 5}.c4{grid-column:span 4}.c6{grid-column:span 6}.c8{grid-column:span 8}.c3{grid-column:span 3}
+.r-tall{aspect-ratio:4/5}.r-wide{aspect-ratio:3/2}.r-sq{aspect-ratio:1/1}
+.g.arch-top{border-radius:999px 999px 0 0}
+.listings{margin-top:clamp(80px,10vw,130px)}
+.listing-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(16px,2vw,28px)}
+.listing .g{aspect-ratio:4/3;margin-bottom:16px}
+.listing h4{font-family:var(--serif);font-weight:400;font-size:22px;line-height:1.2}
+.listing p{font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:var(--taupe);margin-top:4px}
+
+/* video */
+.videos{background:var(--linen)}
+.video-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:clamp(18px,2.4vw,32px)}
+.video-grid .vid:first-child{grid-column:1/-1}
+.vid-frame{position:relative;aspect-ratio:16/9;background:#E9E4DC;overflow:hidden}
+.vid-frame>img{width:100%;height:100%;object-fit:cover;transition:transform 1.4s var(--ease)}
+.vid-frame video,.vid-frame iframe{position:absolute;inset:0;width:100%;height:100%;border:0;background:#000;object-fit:contain}
+.vid-play{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;width:100%;background:rgba(43,41,38,.08);transition:background .5s var(--ease)}
+.vid-play:hover{background:rgba(43,41,38,.18)}
+.vid-play:hover+img,.vid-frame:hover>img{transform:scale(1.03)}
+.play-dot{width:84px;height:84px;border-radius:50%;background:rgba(248,246,242,.92);display:flex;align-items:center;justify-content:center;transition:transform .5s var(--ease)}
+.vid-play:hover .play-dot{transform:scale(1.08)}
+.play-dot svg{width:18px;height:18px;margin-left:4px;fill:var(--ink)}
+.vid-meta{display:flex;justify-content:space-between;gap:20px;align-items:baseline;padding-top:16px;flex-wrap:wrap}
+.vid-meta h4{font-family:var(--serif);font-weight:400;font-size:22px}
+.vid-meta span{font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--taupe)}
+.vid-title{position:absolute;inset:0;display:flex;align-items:flex-end;padding:24px 28px;font-family:var(--serif);font-size:clamp(26px,3vw,40px);font-weight:300;color:var(--taupe);background:linear-gradient(135deg,#EFEAE2,#E2DCD2)}
+.vid-play{z-index:2}
+.vid-error{position:absolute;inset:0;display:flex;flex-direction:column;gap:14px;align-items:center;justify-content:center;text-align:center;padding:24px;background:var(--linen);font-size:15px;color:#5E5750}
+
+/* process */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:clamp(24px,3vw,48px)}
+.step{border-top:1px solid var(--ink);padding-top:26px}
+.step-num{font-family:var(--serif);font-style:italic;font-size:15px;color:var(--taupe);margin-bottom:16px}
+.step h3{font-size:26px;margin-bottom:12px}
+.step p{font-size:15px;color:#5E5750}
+
+/* testimonials */
+.quotes{background:var(--linen)}
+.quote-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(28px,4vw,64px)}
+.quote blockquote{font-family:var(--serif);font-size:clamp(21px,1.8vw,25px);line-height:1.45;font-weight:300;font-style:italic}
+.quote blockquote::before{content:"“";display:block;font-size:64px;line-height:.6;color:var(--clay);font-style:normal;margin-bottom:18px}
+.quote cite{display:block;margin-top:26px;font-style:normal;font-size:12px;letter-spacing:.18em;text-transform:uppercase}
+.quote cite span{display:block;color:var(--taupe);margin-top:4px;letter-spacing:.12em;text-transform:none;font-size:14px}
+
+/* pricing */
+.price-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(16px,2vw,28px)}
+.plan{border:1px solid var(--stone);padding:clamp(32px,3vw,48px);display:flex;flex-direction:column;background:var(--paper);position:relative}
+.plan.best{background:var(--linen);border-color:var(--clay)}
+.plan-flag{position:absolute;top:-1px;right:28px;background:var(--ink);color:var(--paper);font-size:10px;letter-spacing:.24em;text-transform:uppercase;padding:7px 12px}
+.plan h3{margin:14px 0 22px}
+.plan-price{font-family:var(--serif);font-size:58px;font-weight:300;line-height:1}
+.plan-price sup{font-size:24px;vertical-align:top;margin-right:3px;position:relative;top:8px}
+.plan-note{font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--taupe);margin:10px 0 28px}
+.plan ul{list-style:none;margin-bottom:36px;flex:1}
+.plan li{padding:11px 0;border-top:1px solid var(--stone);font-size:15px;color:#5E5750}
+.plan .btn{justify-content:center}
+.addons{margin-top:clamp(28px,3vw,44px);border-top:1px solid var(--stone)}
+.addon{display:grid;grid-template-columns:1.1fr 2fr auto auto;gap:28px;align-items:center;padding:28px 0;border-bottom:1px solid var(--stone)}
+.addon h4{font-family:var(--serif);font-weight:400;font-size:26px}
+.addon p{font-size:15px;color:#5E5750}
+.addon .amt{font-family:var(--serif);font-size:34px;font-weight:300}
+.price-foot{margin-top:36px;text-align:center;font-size:14px;color:var(--taupe)}
+.price-foot a{border-bottom:1px solid var(--clay)}
+
+/* about */
+.about-grid{display:grid;grid-template-columns:.85fr 1fr;gap:clamp(48px,8vw,120px);align-items:center}
+.about-img{aspect-ratio:3/4;max-width:460px}
+.about-img img{object-position:center 30%}
+.about-copy h2{margin:18px 0 30px}
+.about-copy p{color:#5E5750;margin-bottom:18px;max-width:34em}
+.about-copy .pull{font-family:var(--serif);font-size:clamp(22px,2vw,27px);font-style:italic;color:var(--ink);line-height:1.4;margin:34px 0;padding-left:24px;border-left:1px solid var(--clay)}
+.sig{display:flex;gap:30px;align-items:center;flex-wrap:wrap;margin-top:34px}
+
+/* cta */
+.cta{background:var(--linen);text-align:center}
+.cta h2{max-width:14em;margin:22px auto 26px}
+.cta .lead{margin:0 auto 44px}
+.cta-actions{display:flex;justify-content:center;gap:28px;flex-wrap:wrap;align-items:center}
+
+/* footer */
+footer{padding:80px 0 40px}
+.foot-grid{display:grid;grid-template-columns:1.6fr 1fr 1fr 1fr;gap:40px;padding-bottom:60px;border-bottom:1px solid var(--stone)}
+.foot-grid p{font-size:14px;color:var(--taupe);margin-top:18px;max-width:24em}
+.foot-col h5{font-size:11px;letter-spacing:.24em;text-transform:uppercase;font-weight:400;color:var(--taupe);margin-bottom:18px}
+.foot-col a,.foot-col span{display:block;font-size:14px;color:#5E5750;padding:4px 0}
+.foot-col a:hover{color:var(--ink)}
+.foot-base{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;padding-top:28px;font-size:12px;color:var(--taupe);letter-spacing:.06em}
+
+/* lightbox */
+.lb{position:fixed;inset:0;z-index:100;background:rgba(248,246,242,.97);display:flex;align-items:center;justify-content:center;opacity:0;pointer-events:none;transition:opacity .4s var(--ease)}
+.lb.open{opacity:1;pointer-events:auto}
+.lb img{max-width:min(92vw,1600px);max-height:82vh;object-fit:contain;box-shadow:0 30px 80px rgba(43,41,38,.12)}
+.lb-btn{position:absolute;font-size:12px;letter-spacing:.22em;text-transform:uppercase;padding:16px;color:var(--ink)}
+.lb-close{top:20px;right:24px}
+.lb-prev{left:16px;top:50%;transform:translateY(-50%)}
+.lb-next{right:16px;top:50%;transform:translateY(-50%)}
+.lb-count{position:absolute;bottom:26px;left:0;right:0;text-align:center;font-size:12px;letter-spacing:.2em;color:var(--taupe)}
+
+/* reveal */
+.js .reveal{opacity:0;transform:translateY(24px);transition:opacity 1.1s var(--ease),transform 1.1s var(--ease)}
+.js .reveal.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.js .reveal{opacity:1;transform:none}html{scroll-behavior:auto}}
+
+/* responsive */
+@media (max-width:1024px){
+  .nav-links{display:none}
+  .menu-btn{display:block;z-index:60}
+  .svc-grid{grid-template-columns:repeat(2,1fr)}
+  .svc,.svc:not(:nth-child(3n+1)){padding:40px 32px 44px 0;border-left:0}
+  .svc:nth-child(even){padding-left:32px;border-left:1px solid var(--stone)}
+  .steps{grid-template-columns:repeat(2,1fr);row-gap:48px}
+  .quote-grid{grid-template-columns:1fr;max-width:640px}
+  .price-grid{grid-template-columns:1fr;max-width:560px;margin:0 auto}
+  .addon{grid-template-columns:1fr auto;gap:8px 20px}
+  .addon p{grid-column:1/-1;grid-row:2}
+  .addon .btn{grid-column:1/-1;justify-self:start;margin-top:10px}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:760px){
+  .hero-grid{grid-template-columns:1fr}
+  .hero-img{order:-1;aspect-ratio:4/4.4;max-height:62vh}
+  .stats{grid-template-columns:repeat(2,1fr)}
+  .stat:nth-child(3){border-left:0}
+  .stat:nth-child(n+3){border-top:1px solid var(--stone)}
+  .svc-grid{grid-template-columns:1fr}
+  .svc,.svc:not(:nth-child(3n+1)),.svc:nth-child(even){padding:36px 0 40px;border-left:0}
+  .gallery{grid-template-columns:repeat(2,1fr)}
+  .gallery .g{grid-column:span 1;aspect-ratio:4/5!important}
+  .gallery .g.full{grid-column:1/-1;aspect-ratio:4/3!important}
+  .gallery .g.arch-top{aspect-ratio:4/5!important}
+  .listing-grid{grid-template-columns:1fr}
+  .video-grid{grid-template-columns:1fr}
+  .steps{grid-template-columns:1fr}
+  .about-grid{grid-template-columns:1fr}
+  .about-img{max-width:none;aspect-ratio:4/4.6}
+  .foot-grid{grid-template-columns:1fr}
+  .lb-prev,.lb-next{top:auto;bottom:12px;transform:none}
+}
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<header class="nav" id="nav">
+  <div class="wrap nav-inner">
+    <a href="#top" class="wordmark">Austin Home Lens</a>
+    <ul class="nav-links">
+      <li><a href="#services">Services</a></li>
+      <li><a href="#portfolio">Portfolio</a></li>
+      <li><a href="#videos">Video</a></li>
+      <li><a href="#pricing">Pricing</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="https://austinhomelens.aryeo.com/portal" target="_blank" rel="noopener" class="nav-book">Book a Shoot</a></li>
+    </ul>
+    <button class="menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false"><span></span><span></span></button>
+  </div>
+</header>
+<nav class="mobile-menu" id="mobileMenu" aria-label="Mobile">
+  <a href="#services">Services</a>
+  <a href="#portfolio">Portfolio</a>
+  <a href="#videos">Video</a>
+  <a href="#pricing">Pricing</a>
+  <a href="#about">About</a>
+  <a href="https://austinhomelens.aryeo.com/portal" target="_blank" rel="noopener" class="btn btn-dark">Book a Shoot</a>
+</nav>
+
+<main id="top">
+
+<!-- HERO -->
+<section class="hero">
+  <div class="wrap">
+    <div class="hero-grid">
+      <div class="hero-copy">
+        <p class="eyebrow">Real Estate Photography &amp; Film — Austin, Texas</p>
+        <h1>Homes, seen<br>the way they <em>feel</em>.</h1>
+        <p class="lead">Calm, light-filled photography, cinematic video and drone aerials for Austin agents. Edited by hand and in your portal within 24 hours.</p>
+        <div class="hero-actions">
+          <a href="https://austinhomelens.aryeo.com/portal" target="_blank" rel="noopener" class="btn btn-dark">Book Your Shoot</a>
+          <a href="#portfolio" class="link">View the Work</a>
+        </div>
+      </div>
+      <div class="arch hero-img">
+        <img src="images/lounge-columns.jpg" srcset="images/lounge-columns-sm.jpg 900w, images/lounge-columns.jpg 2200w" sizes="(max-width:760px) 100vw, 52vw" alt="Light-filled lounge with white columns and city views" fetchpriority="high">
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- STATS -->
+<div class="wrap reveal">
+  <div class="stats">
+    <div class="stat"><div class="stat-num">500+</div><div class="stat-label">Listings Photographed</div></div>
+    <div class="stat"><div class="stat-num">24 hr</div><div class="stat-label">Turnaround</div></div>
+    <div class="stat"><div class="stat-num">98%</div><div class="stat-label">Agent Satisfaction</div></div>
+    <div class="stat"><div class="stat-num">5.0</div><div class="stat-label">Average Rating</div></div>
+  </div>
+  <div class="brokers">
+    <span class="eyebrow">Trusted by agents at</span>
+    <span>Keller Williams</span><span>Compass</span><span>eXp Realty</span><span>RE/MAX</span><span>Douglas Elliman</span><span>ERA Experts</span><span>Sprout Realty</span><span>Thrive Realty</span>
+  </div>
+</div>
+
+<!-- STATEMENT -->
+<section class="statement">
+  <div class="wrap reveal">
+    <p>Good listing photos don't shout. They let the light, the space and the details speak, so buyers walk in feeling like they already know the home.</p>
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section class="services" id="services">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <div>
+        <p class="eyebrow">Services</p>
+        <h2>Everything a listing needs,<br><em>from one booking.</em></h2>
+      </div>
+      <p class="lead">Photo, video, aerials and the extras, shot in one visit and delivered together to your Aryeo portal.</p>
+    </div>
+    <div class="svc-grid reveal">
+      <div class="svc">
+        <div class="svc-num">i.</div>
+        <h3>Photography</h3>
+        <p>Carefully blended interior and exterior photos, true to color and edited by hand so every room reads bright, open and real.</p>
+        <span class="svc-tag">Most Popular</span>
+      </div>
+      <div class="svc">
+        <div class="svc-num">ii.</div>
+        <h3>Cinematic Video</h3>
+        <p>Smooth, edited walkthroughs set to music. Sized for MLS, Instagram Reels and your single-property website.</p>
+        <span class="svc-tag">MLS + Social</span>
+      </div>
+      <div class="svc">
+        <div class="svc-num">iii.</div>
+        <h3>Drone Aerials</h3>
+        <p>Photo and video from above that shows the lot, the setting and the neighborhood, flown by an FAA-certified pilot.</p>
+        <span class="svc-tag">FAA Certified</span>
+      </div>
+      <div class="svc">
+        <div class="svc-num">iv.</div>
+        <h3>Twilight</h3>
+        <p>Dusk exteriors with a warm glow from every window. Twilight shots draw the eye, and buyers stop scrolling.</p>
+        <span class="svc-tag">High Impact</span>
+      </div>
+      <div class="svc">
+        <div class="svc-num">v.</div>
+        <h3>Virtual Staging</h3>
+        <p>Empty rooms, tastefully furnished. Buyers can picture themselves living there, and you skip the moving truck.</p>
+        <span class="svc-tag">Vacant Listings</span>
+      </div>
+      <div class="svc">
+        <div class="svc-num">vi.</div>
+        <h3>3D Tours &amp; Floor Plans</h3>
+        <p>Zillow 3D Home tours, interactive floor plans and a branded single-property site, all delivered the same day.</p>
+        <span class="svc-tag">Via Aryeo</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PORTFOLIO -->
+<section id="portfolio">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <div>
+        <p class="eyebrow">Selected Work</p>
+        <h2>The Portfolio</h2>
+      </div>
+      <a href="https://austinhomelens.aryeo.com/portal" target="_blank" rel="noopener" class="link">Full Library in Portal →</a>
+    </div>
+
+    <div class="feature-label reveal">
+      <h3>High-Rise Residence &amp; Rooftop, <em>Downtown Austin</em></h3>
+    </div>
+    <div class="gallery reveal" id="gallery">
+      <figure class="g c7 full" style="aspect-ratio:7/5" data-full="images/kitchen-island.jpg"><img loading="lazy" src="images/kitchen-island-sm.jpg" srcset="images/kitchen-island-sm.jpg 900w, images/kitchen-island.jpg 2200w" sizes="(max-width:760px) 100vw, 58vw" alt="Stone kitchen island with globe pendant lights"><figcaption>Kitchen Island</figcaption></figure>
+      <figure class="g c5 arch-top" style="aspect-ratio:1/1" data-full="images/lounge-portrait.jpg"><img loading="lazy" src="images/lounge-portrait-sm.jpg" alt="Lounge seating between white columns"><figcaption>Lounge</figcaption></figure>
+      <figure class="g c4 r-tall" data-full="images/white-kitchen.jpg"><img loading="lazy" src="images/white-kitchen-sm.jpg" alt="Bright white kitchen with hardwood floors"><figcaption>Open Kitchen</figcaption></figure>
+      <figure class="g c4 r-tall" data-full="images/living-dining.jpg"><img loading="lazy" src="images/living-dining-sm.jpg" alt="Living and dining room with sage walls"><figcaption>Living &amp; Dining</figcaption></figure>
+      <figure class="g c4 r-tall" data-full="images/primary-bath.jpg"><img loading="lazy" src="images/primary-bath-sm.jpg" alt="White primary bathroom with soaking tub"><figcaption>Primary Bath</figcaption></figure>
+      <figure class="g c8 r-wide full" data-full="images/rooftop-terrace.jpg"><img loading="lazy" src="images/rooftop-terrace-sm.jpg" srcset="images/rooftop-terrace-sm.jpg 900w, images/rooftop-terrace.jpg 2200w" sizes="(max-width:760px) 100vw, 66vw" alt="Rooftop terrace with skyline views"><figcaption>Rooftop Terrace</figcaption></figure>
+      <figure class="g c4" style="aspect-ratio:3/4" data-full="images/game-room-portrait.jpg"><img loading="lazy" src="images/game-room-portrait-sm.jpg" alt="Game room lounge chairs and window wall"><figcaption>Game Room</figcaption></figure>
+      <figure class="g c6 r-wide" data-full="images/library-lounge.jpg"><img loading="lazy" src="images/library-lounge-sm.jpg" alt="Library lounge with leather chairs"><figcaption>Library Lounge</figcaption></figure>
+      <figure class="g c6 r-wide" data-full="images/kitchen-bar.jpg"><img loading="lazy" src="images/kitchen-bar-sm.jpg" alt="Kitchen bar with stools and pendant lights"><figcaption>Kitchen Bar</figcaption></figure>
+      <figure class="g c4 r-sq" data-full="images/wet-bar.jpg"><img loading="lazy" src="images/wet-bar-sm.jpg" alt="Wet bar with marble island"><figcaption>Wet Bar</figcaption></figure>
+      <figure class="g c4 r-sq" data-full="images/living-room.jpg"><img loading="lazy" src="images/living-room-sm.jpg" alt="Living room with leather lounge chairs"><figcaption>Living Room</figcaption></figure>
+      <figure class="g c4 r-sq" data-full="images/billiards.jpg"><img loading="lazy" src="images/billiards-sm.jpg" alt="Billiards room with city views"><figcaption>Billiards Room</figcaption></figure>
+    </div>
+
+    <div class="listings">
+      <div class="section-head reveal" style="margin-bottom:40px">
+        <div>
+          <p class="eyebrow">Recent Listings</p>
+          <h2 style="font-size:clamp(30px,3.4vw,44px)">Around Austin</h2>
+        </div>
+      </div>
+      <div class="listing-grid reveal">
+        <div class="listing">
+          <figure class="g" data-full="https://cdn.aryeo.com/listings/8616-mendocino-dr-austin-78735-24604811/resized/large/large-019e1a07-b625-7296-b98d-898d7d662bb3.jpeg"><img loading="lazy" src="https://cdn.aryeo.com/listings/8616-mendocino-dr-austin-78735-24604811/resized/large/large-019e1a07-b625-7296-b98d-898d7d662bb3.jpeg" alt="8616 Mendocino Dr, Austin"></figure>
+          <h4>8616 Mendocino Dr</h4><p>Austin 78735</p>
+        </div>
+        <div class="listing">
+          <figure class="g" data-full="https://cdn.aryeo.com/listings/1711-singleton-ave-austin-tx-78702-24293906/resized/large/large-019dd69d-7f4c-73a3-88c3-3738f658f6c2.jpeg"><img loading="lazy" src="https://cdn.aryeo.com/listings/1711-singleton-ave-austin-tx-78702-24293906/resized/large/large-019dd69d-7f4c-73a3-88c3-3738f658f6c2.jpeg" alt="1711 Singleton Ave, Austin"></figure>
+          <h4>1711 Singleton Ave</h4><p>Austin 78702</p>
+        </div>
+        <div class="listing">
+          <figure class="g" data-full="https://cdn.aryeo.com/listings/3320-desert-shade-bnd-leander-tx-78641-22919939/resized/large/large-019cfecd-cf11-736a-b8f3-18d3fc74a19e.jpeg"><img loading="lazy" src="https://cdn.aryeo.com/listings/3320-desert-shade-bnd-leander-tx-78641-22919939/resized/large/large-019cfecd-cf11-736a-b8f3-18d3fc74a19e.jpeg" alt="3320 Desert Shade Bnd, Leander"></figure>
+          <h4>3320 Desert Shade Bnd</h4><p>Leander 78641</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- VIDEO
+     How videos work (simple + reliable):
+     - Nothing loads until a visitor taps play, so the page stays fast.
+     - data-video can be EITHER:
+         1) an MP4 file in the /videos folder, e.g. "videos/1711-singleton.mp4"
+            (export as MP4 / H.264, 1080p — NOT .MOV), or
+         2) a YouTube or Vimeo link, e.g. "https://youtu.be/XXXXXXXX" or "https://vimeo.com/123456789"
+     - If a video can't play, visitors see a "Watch in portal" message instead of a broken player.
+-->
+<section class="videos" id="videos">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <div>
+        <p class="eyebrow">Film</p>
+        <h2>Property Videos</h2>
+      </div>
+      <p class="lead">Video listings draw far more inquiries than photos alone. Each one is edited, scored and delivered ready for MLS, Instagram and your listing site.</p>
+    </div>
+    <div class="video-grid reveal">
+      <div class="vid">
+        <div class="vid-frame" data-video="videos/3320-desert-shade.mp4">
+          <button class="vid-play" aria-label="Play video: 3320 Desert Shade Bnd"><span class="play-dot"><svg viewBox="0 0 16 18"><path d="M0 0l16 9-16 9z"/></svg></span></button>
+          <img loading="lazy" src="https://cdn.aryeo.com/listings/3320-desert-shade-bnd-leander-tx-78641-22919939/resized/large/large-019cfecd-ce55-72a9-a995-4dfe63204224.jpeg" alt="">
+        </div>
+        <div class="vid-meta"><h4>3320 Desert Shade Bnd</h4><span>Featured · Leander</span></div>
+      </div>
+      <div class="vid">
+        <div class="vid-frame" data-video="videos/7907-tisdale.mp4">
+          <button class="vid-play" aria-label="Play video: 7907 Tisdale Dr"><span class="play-dot"><svg viewBox="0 0 16 18"><path d="M0 0l16 9-16 9z"/></svg></span></button>
+          <div class="vid-title">7907 Tisdale Dr</div>
+        </div>
+        <div class="vid-meta"><h4>7907 Tisdale Dr</h4><span>Austin 78757</span></div>
+      </div>
+      <div class="vid">
+        <div class="vid-frame" data-video="videos/5104-stone-gate-drone.mp4">
+          <button class="vid-play" aria-label="Play video: 5104 Stone Gate Dr drone"><span class="play-dot"><svg viewBox="0 0 16 18"><path d="M0 0l16 9-16 9z"/></svg></span></button>
+          <img loading="lazy" src="https://cdn.aryeo.com/listings/5104-stone-gate-dr-austin-tx-78721-24250751/resized/large/large-019dd410-ee5b-70c6-af97-895a5696bb8a.jpeg" alt="">
+        </div>
+        <div class="vid-meta"><h4>5104 Stone Gate Dr</h4><span>Drone · Austin</span></div>
+      </div>
+    </div>
+    <p class="price-foot reveal"><a href="https://austinhomelens.aryeo.com/portal" target="_blank" rel="noopener">More listing videos in the portal →</a></p>
+  </div>
+</section>
+
+<!-- PROCESS -->
+<section id="process">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <div>
+        <p class="eyebrow">How It Works</p>
+        <h2>Simple, from start <em>to close.</em></h2>
+      </div>
+    </div>
+    <div class="steps reveal">
+      <div class="step"><div class="step-num">01</div><h3>Book Online</h3><p>Choose a package, pick a date and pay securely in the Aryeo portal. It takes about three minutes.</p></div>
+      <div class="step"><div class="step-num">02</div><h3>We Arrive</h3><p>On time and fully equipped. We handle lighting, angles and light staging direction.</p></div>
+      <div class="step"><div class="step-num">03</div><h3>24-Hour Delivery</h3><p>Edited, MLS-ready photos and video land in your portal within a day of the shoot.</p></div>
+      <div class="step"><div class="step-num">04</div><h3>List &amp; Close</h3><p>Download, publish and share. Everything stays in your portal for later use.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section class="quotes">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <div>
+        <p class="eyebrow">Kind Words</p>
+        <h2>From Austin agents</h2>
+      </div>
+    </div>
+    <div class="quote-grid reveal">
+      <div class="quote">
+        <blockquote>My listing had 40 showings in the first weekend. Every agent who walked through said they felt like they already knew the house.</blockquote>
+        <cite>Sarah M.<span>Kuper Sotheby's International Realty</span></cite>
+      </div>
+      <div class="quote">
+        <blockquote>I've tried three other photographers in Austin. This is a different league: luxury-level quality, an insane turnaround, and a portal that makes sharing easy.</blockquote>
+        <cite>Marcus T.<span>Realty Austin · Top 1% Producer</span></cite>
+      </div>
+      <div class="quote">
+        <blockquote>The twilight shoot for my Westlake listing was breathtaking. We went under contract in 48 hours, over asking.</blockquote>
+        <cite>Jennifer L.<span>Compass Austin</span></cite>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PRICING -->
+<section id="pricing">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <div>
+        <p class="eyebrow">Pricing</p>
+        <h2>Clear, flat-rate <em>packages.</em></h2>
+      </div>
+      <p class="lead">Every package includes 24-hour delivery, MLS-ready files and full access to your Aryeo client portal.</p>
+    </div>
+    <div class="price-grid reveal">
+      <div class="plan">
+        <p class="eyebrow">Foundation</p>
+        <h3>Essentials</h3>
+        <div class="plan-price"><sup>$</sup>250</div>
+        <p class="plan-note">Flat rate</p>
+        <ul>
+          <li>High-res interior &amp; exterior photos</li>
+          <li>Professionally shot &amp; edited</li>
+          <li>Zillow 3D Home tour</li>
+          <li>Interactive floor plan</li>
+          <li>24-hour delivery via Aryeo</li>
+        </ul>
+        <a href="https://austinhomelens.aryeo.com/portal" target="_blank" rel="noopener" class="btn btn-line">Book Essentials</a>
+      </div>
+      <div class="plan best">
+        <span class="plan-flag">Best Value</span>
+        <p class="eyebrow">Complete</p>
+        <h3>Essentials + Video</h3>
+        <div class="plan-price"><sup>$</sup>550</div>
+        <p class="plan-note">Flat rate</p>
+        <ul>
+          <li>Everything in Essentials</li>
+          <li>Cinematic listing video</li>
+          <li>Zillow 3D Home tour</li>
+          <li>Interactive floor plan</li>
+          <li>MLS + social-ready files</li>
+          <li>24-hour delivery via Aryeo</li>
+        </ul>
+        <a href="https://austinhomelens.aryeo.com/portal" target="_blank" rel="noopener" class="btn btn-dark">Book Complete</a>
+      </div>
+      <div class="plan">
+        <p class="eyebrow">Media</p>
+        <h3>Video Only</h3>
+        <div class="plan-price"><sup>$</sup>250</div>
+        <p class="plan-note">Flat rate</p>
+        <ul>
+          <li>Listing video with sound</li>
+          <li>Agent feature (if requested)</li>
+          <li>Drone footage included</li>
+          <li>Final edited video</li>
+          <li>Instagram cut, up to 60 sec</li>
+        </ul>
+        <a href="https://austinhomelens.aryeo.com/portal" target="_blank" rel="noopener" class="btn btn-line">Book Video</a>
+      </div>
+    </div>
+
+    <div class="addons reveal">
+      <div class="addon">
+        <h4>Drone Photo &amp; Video</h4>
+        <p>Aerial views covering the full lot and surroundings. FAA-certified pilot. Book it alone or as an add-on.</p>
+        <span class="amt">$175</span>
+        <a href="https://austinhomelens.aryeo.com/portal" target="_blank" rel="noopener" class="link">Add →</a>
+      </div>
+      <div class="addon">
+        <h4>Agent Headshots</h4>
+        <p>Polished, retouched portraits for business cards, websites and social, with multiple poses and looks.</p>
+        <span class="amt">$100</span>
+        <a href="https://austinhomelens.aryeo.com/portal" target="_blank" rel="noopener" class="link">Add →</a>
+      </div>
+    </div>
+    <p class="price-foot">See full package details and book instantly at <a href="https://austinhomelens.aryeo.com/portal" target="_blank" rel="noopener">austinhomelens.aryeo.com</a></p>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about" style="padding-top:0">
+  <div class="wrap">
+    <div class="about-grid">
+      <div class="arch about-img reveal">
+        <img loading="lazy" src="images/tomas-sm.jpg" srcset="images/tomas-sm.jpg 675w, images/tomas.jpg 1650w" sizes="(max-width:760px) 100vw, 40vw" alt="Tomas Montano, owner and photographer at Austin Home Lens">
+      </div>
+      <div class="about-copy reveal">
+        <p class="eyebrow">Behind the Lens</p>
+        <h2>Meet Tomas <em>Montano</em></h2>
+        <p>I'm the owner of Austin Home Lens, a local real estate photography and media company here in Austin. I started it because I believe great photography changes outcomes for agents and their clients.</p>
+        <p>My background is in sales and marketing, so I know how much strong visuals matter when you're marketing a home. My goal is to give every agent clean, professional photography, video and drone media that gets their listing noticed, from the first scroll to the signed contract.</p>
+        <p class="pull">“Strong visuals aren't a luxury in today's market. They're the difference between a listing that sits and one that sells.”</p>
+        <div class="sig">
+          <a href="https://austinhomelens.aryeo.com/portal" target="_blank" rel="noopener" class="btn btn-dark">Book a Shoot</a>
+          <a href="https://www.instagram.com/austinhomelens/" target="_blank" rel="noopener" class="link">Instagram</a>
+          <a href="https://www.facebook.com/austinhomelens" target="_blank" rel="noopener" class="link">Facebook</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="cta">
+  <div class="wrap reveal">
+    <p class="eyebrow">Your Next Listing</p>
+    <h2>Let's make it look <em>as good as it lives.</em></h2>
+    <p class="lead">Book in three minutes. Shot this week, delivered within a day.</p>
+    <div class="cta-actions">
+      <a href="https://austinhomelens.aryeo.com/portal" target="_blank" rel="noopener" class="btn btn-dark">Book Your Shoot</a>
+      <a href="mailto:austinhomelens@gmail.com" class="link">austinhomelens@gmail.com</a>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- FOOTER -->
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <a href="#top" class="wordmark">Austin Home Lens</a>
+        <p>Real estate photography, video and aerials for Austin and the surrounding area.</p>
+      </div>
+      <div class="foot-col">
+        <h5>Services</h5>
+        <a href="#services">Photography</a><a href="#services">Cinematic Video</a><a href="#services">Drone Aerials</a><a href="#services">Twilight</a><a href="#services">Virtual Staging</a>
+      </div>
+      <div class="foot-col">
+        <h5>Explore</h5>
+        <a href="#portfolio">Portfolio</a><a href="#videos">Video</a><a href="#pricing">Pricing</a><a href="#about">About Tomas</a><a href="https://austinhomelens.aryeo.com/portal" target="_blank" rel="noopener">Client Portal</a>
+      </div>
+      <div class="foot-col">
+        <h5>Contact</h5>
+        <a href="mailto:austinhomelens@gmail.com">austinhomelens@gmail.com</a>
+        <a href="https://www.instagram.com/austinhomelens/" target="_blank" rel="noopener">@austinhomelens</a>
+        <a href="https://www.facebook.com/austinhomelens" target="_blank" rel="noopener">Facebook</a>
+        <span>Austin, TX &amp; surrounds</span>
+      </div>
+    </div>
+    <div class="foot-base">
+      <span>© <span id="yr">2026</span> Austin Home Lens · Tomas Montano</span>
+      <span>Austin, Texas</span>
+    </div>
+  </div>
+</footer>
+
+<!-- LIGHTBOX -->
+<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Photo viewer">
+  <button class="lb-btn lb-close" id="lbClose">Close ✕</button>
+  <button class="lb-btn lb-prev" id="lbPrev">← Prev</button>
+  <img id="lbImg" src="" alt="">
+  <button class="lb-btn lb-next" id="lbNext">Next →</button>
+  <div class="lb-count" id="lbCount"></div>
+</div>
+
+<script>
+document.documentElement.classList.add('js');
+document.getElementById('yr').textContent = new Date().getFullYear();
+
+/* nav */
+var nav = document.getElementById('nav');
+function onScroll(){ nav.classList.toggle('scrolled', window.scrollY > 30); }
+window.addEventListener('scroll', onScroll, {passive:true}); onScroll();
+
+var menuBtn = document.getElementById('menuBtn');
+function setMenu(open){
+  document.body.classList.toggle('menu-open', open);
+  menuBtn.setAttribute('aria-expanded', open);
+  document.body.style.overflow = open ? 'hidden' : '';
+}
+menuBtn.addEventListener('click', function(){ setMenu(!document.body.classList.contains('menu-open')); });
+document.querySelectorAll('#mobileMenu a').forEach(function(a){ a.addEventListener('click', function(){ setMenu(false); }); });
+
+/* reveal on scroll */
+if ('IntersectionObserver' in window) {
+  var io = new IntersectionObserver(function(entries){
+    entries.forEach(function(e){ if (e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target); } });
+  }, {rootMargin:'0px 0px -8% 0px'});
+  document.querySelectorAll('.reveal').forEach(function(el){ io.observe(el); });
+} else {
+  document.querySelectorAll('.reveal').forEach(function(el){ el.classList.add('in'); });
+}
+
+/* lightbox */
+var figs = Array.prototype.slice.call(document.querySelectorAll('figure.g[data-full]'));
+var lb = document.getElementById('lb'), lbImg = document.getElementById('lbImg'), lbCount = document.getElementById('lbCount'), idx = 0;
+function show(i){
+  idx = (i + figs.length) % figs.length;
+  var f = figs[idx];
+  lbImg.src = f.getAttribute('data-full');
+  lbImg.alt = f.querySelector('img').alt;
+  lbCount.textContent = (idx + 1) + ' / ' + figs.length;
+}
+function openLb(i){ show(i); lb.classList.add('open'); document.body.style.overflow = 'hidden'; }
+function closeLb(){ lb.classList.remove('open'); document.body.style.overflow = ''; }
+figs.forEach(function(f, i){
+  f.setAttribute('tabindex', '0');
+  f.addEventListener('click', function(){ openLb(i); });
+  f.addEventListener('keydown', function(e){ if (e.key === 'Enter') openLb(i); });
+});
+document.getElementById('lbClose').addEventListener('click', closeLb);
+document.getElementById('lbPrev').addEventListener('click', function(){ show(idx - 1); });
+document.getElementById('lbNext').addEventListener('click', function(){ show(idx + 1); });
+lb.addEventListener('click', function(e){ if (e.target === lb) closeLb(); });
+document.addEventListener('keydown', function(e){
+  if (!lb.classList.contains('open')) return;
+  if (e.key === 'Escape') closeLb();
+  if (e.key === 'ArrowRight') show(idx + 1);
+  if (e.key === 'ArrowLeft') show(idx - 1);
+});
+
+/* video: click-to-play, loads nothing until tapped */
+var PORTAL = 'https://austinhomelens.aryeo.com/portal';
+function embedUrl(src){
+  var m;
+  if ((m = src.match(/(?:youtu\.be\/|youtube\.com\/(?:watch\?v=|embed\/|shorts\/))([\w-]{6,})/))) return 'https://www.youtube-nocookie.com/embed/' + m[1] + '?autoplay=1&rel=0&playsinline=1';
+  if ((m = src.match(/vimeo\.com\/(?:video\/)?(\d+)/))) return 'https://player.vimeo.com/video/' + m[1] + '?autoplay=1&title=0&byline=0&portrait=0';
+  return null;
+}
+function videoError(frame){
+  frame.innerHTML = '<div class="vid-error"><span>This video is available in the client portal.</span><a class="link" target="_blank" rel="noopener" href="' + PORTAL + '">Watch in Portal →</a></div>';
+}
+document.querySelectorAll('.vid-frame').forEach(function(frame){
+  var btn = frame.querySelector('.vid-play');
+  btn.addEventListener('click', function(){
+    var src = frame.getAttribute('data-video');
+    var poster = frame.querySelector('img') ? frame.querySelector('img').src : '';
+    // pause any other playing videos
+    document.querySelectorAll('.vid-frame video').forEach(function(v){ v.pause(); });
+    var embed = embedUrl(src);
+    if (embed) {
+      var ifr = document.createElement('iframe');
+      ifr.src = embed;
+      ifr.allow = 'autoplay; fullscreen; picture-in-picture';
+      ifr.allowFullscreen = true;
+      ifr.title = btn.getAttribute('aria-label');
+      frame.innerHTML = ''; frame.appendChild(ifr);
+      return;
+    }
+    var v = document.createElement('video');
+    v.controls = true; v.playsInline = true; v.preload = 'auto';
+    v.setAttribute('playsinline', ''); v.setAttribute('webkit-playsinline', '');
+    if (poster) v.poster = poster;
+    var s = document.createElement('source');
+    s.src = src; s.type = 'video/mp4';
+    s.addEventListener('error', function(){ videoError(frame); });
+    v.addEventListener('error', function(){ videoError(frame); });
+    v.appendChild(s);
+    frame.innerHTML = ''; frame.appendChild(v);
+    var p = v.play(); if (p && p.catch) p.catch(function(){ /* autoplay blocked: controls still shown */ });
+  });
+});
+</script>
+</body>
+</html>

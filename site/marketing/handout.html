@@ -1,0 +1,46 @@
+<!DOCTYPE html><html><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+@page{size:letter;margin:0}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Jost,sans-serif;font-weight:300;color:#2B2926;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+.sheet{width:8.5in;height:11in;display:grid;grid-template-columns:1fr 1fr;grid-template-rows:1fr 1fr;position:relative}
+.sheet:after,.sheet:before{content:"";position:absolute;background:transparent;border:0 dashed #E2DCD2}
+.sheet:before{left:50%;top:0;bottom:0;border-left-width:1px}
+.sheet:after{top:50%;left:0;right:0;border-top-width:1px}
+.card{width:4.25in;height:5.5in;padding:.22in;display:flex}
+.in{flex:1;background:#F8F6F2;border:1px solid #E2DCD2;display:flex;flex-direction:column;align-items:center;text-align:center;overflow:hidden}
+.stripe{width:100%;height:18px;display:block;flex:none}
+.body{padding:.16in .24in .14in;display:flex;flex-direction:column;align-items:center;flex:1;width:100%}
+.ey{font-size:7.5pt;letter-spacing:.26em;text-transform:uppercase;color:#857B6F}
+h1{font-family:'Cormorant Garamond',serif;font-weight:300;font-size:29pt;line-height:1;margin:.05in 0 .02in}
+h1 em{color:#C62828}
+.lead{font-size:8.6pt;line-height:1.45;color:#5E5750;margin-bottom:.08in}
+.qr{background:#fff;border:1px solid #E2DCD2;padding:.09in;margin:.02in 0 .07in}
+.qr img{width:1.42in;height:1.42in;display:block}
+.scan{font-size:7.5pt;letter-spacing:.22em;text-transform:uppercase;margin-bottom:.08in}
+.steps{width:100%;border-top:1px solid #2B2926;text-align:left;font-size:8.2pt;line-height:1.35;color:#5E5750}
+.steps div{display:flex;gap:.1in;padding:.045in 0;border-bottom:1px solid #E2DCD2}
+.steps b{font-family:'Cormorant Garamond',serif;font-style:italic;font-weight:400;color:#857B6F;font-size:10pt;width:.2in;flex:none}
+.steps strong{font-weight:500;color:#2B2926}
+.tag{margin-top:auto;font-size:7.6pt;line-height:1.55;color:#857B6F;padding-top:.1in}.tag strong{font-weight:400;color:#2B2926;letter-spacing:.04em}
+.foot{padding-top:.08in;font-size:7pt;letter-spacing:.2em;text-transform:uppercase;color:#857B6F}
+.foot span{color:#2B2926}
+</style></head><body>
+<div class="sheet" id="sheet"></div>
+<template id="t"><div class="card"><div class="in"><svg class="stripe" viewBox="0 0 400 18" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg"><rect width="400" height="18" fill="#FFFFFF"/><polygon points="-24,18 -12,0 0,0 -12,18" fill="#C62828" shape-rendering="crispEdges"/><polygon points="0,18 12,0 24,0 12,18" fill="#C62828" shape-rendering="crispEdges"/><polygon points="24,18 36,0 48,0 36,18" fill="#C62828" shape-rendering="crispEdges"/><polygon points="48,18 60,0 72,0 60,18" fill="#C62828" shape-rendering="crispEdges"/><polygon points="72,18 84,0 96,0 84,18" fill="#C62828" shape-rendering="crispEdges"/><polygon points="96,18 108,0 120,0 108,18" fill="#C62828" shape-rendering="crispEdges"/><polygon points="120,18 132,0 144,0 132,18" fill="#C62828" shape-rendering="crispEdges"/><polygon points="144,18 156,0 168,0 156,18" fill="#C62828" shape-rendering="crispEdges"/><polygon points="168,18 180,0 192,0 180,18" fill="#C62828" shape-rendering="crispEdges"/><polygon points="192,18 204,0 216,0 204,18" fill="#C62828" shape-rendering="crispEdges"/><polygon points="216,18 228,0 240,0 228,18" fill="#C62828" shape-rendering="crispEdges"/><polygon points="240,18 252,0 264,0 252,18" fill="#C62828" shape-rendering="crispEdges"/><polygon points="264,18 276,0 288,0 276,18" fill="#C62828" shape-rendering="crispEdges"/><polygon points="288,18 300,0 312,0 300,18" fill="#C62828" shape-rendering="crispEdges"/><polygon points="312,18 324,0 336,0 324,18" fill="#C62828" shape-rendering="crispEdges"/><polygon points="336,18 348,0 360,0 348,18" fill="#C62828" shape-rendering="crispEdges"/><polygon points="360,18 372,0 384,0 372,18" fill="#C62828" shape-rendering="crispEdges"/><polygon points="384,18 396,0 408,0 396,18" fill="#C62828" shape-rendering="crispEdges"/><polygon points="408,18 420,0 432,0 420,18" fill="#C62828" shape-rendering="crispEdges"/></svg><div class="body">
+<p class="ey">Austin Home Lens presents</p>
+<h1>Candy Cane <em>Land</em></h1>
+<p class="lead">Your photos &amp; videos from tonight are on us!</p>
+<div class="qr"><img src="qr-candycane.png" alt=""></div>
+<p class="scan">Scan to get your photos</p>
+<div class="steps">
+<div><b>01</b><span>Photos &amp; videos posted within <strong>48 hours</strong> (by Sat, Dec 12).</span></div>
+<div><b>02</b><span>Scan the code, tap <strong>View Photos</strong> &amp; download yours, free.</span></div>
+<div><b>03</b><span>Follow &amp; tag <strong>@austinhomelens</strong> on Instagram!</span></div>
+</div>
+<p class="tag">Need listing photos, video or content?<br><strong>Real estate photo · video · drone</strong><br>Zillow Certified Photographer</p>
+<p class="foot">austinhomelens.com/<span>candycane</span></p>
+</div></div></div></template>
+<script>const t=document.getElementById('t').content,s=document.getElementById('sheet');for(let i=0;i<4;i++)s.appendChild(t.cloneNode(true));</script>
+</body></html>

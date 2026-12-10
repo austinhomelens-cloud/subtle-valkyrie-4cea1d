@@ -1,3 +1,9 @@
 # Short link for Google reviews: share austinhomelens.com/google-review anywhere.
 # Replace the URL below with your Google Business Profile "Ask for reviews" link (https://g.page/r/.../review).
 /google-review  https://g.page/r/CRnYmyXDxX8FEBM/review  302
+
+# Short links
+/links            /links.html          200
+/candycane        /candycane.html      200
+# Candy Cane Land gallery: public Dropbox share link for /Events/Candy Cane Land 12.10.26
+/candycane-photos https://www.dropbox.com/scl/fo/s5628kiq49h9v89vr1s1p/AJSeait8KV93Kr5YhP4HMos?rlkey=6sgv3yhywky8w1sjkpfgus93e&dl=0  302

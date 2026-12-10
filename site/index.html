@@ -150,6 +150,18 @@ em{font-style:italic;color:var(--taupe)}
 .creators li{display:flex;justify-content:space-between;gap:20px;padding:18px 0;border-bottom:1px solid rgba(43,41,38,.22);font-family:var(--serif);font-size:clamp(20px,1.8vw,24px);font-weight:300}
 .creators li span{font-family:var(--sans);font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:#6E665C;align-self:center}
 
+/* floor plans */
+.plans{padding-top:0}
+.plans-grid{display:grid;grid-template-columns:1fr 1.15fr;gap:clamp(40px,6vw,96px);align-items:center}
+.plans-copy h2{margin:18px 0 24px}
+.plans-copy .lead{margin-bottom:34px}
+.plans-copy ul{list-style:none;border-top:1px solid var(--stone);margin-bottom:38px}
+.plans-copy li{padding:14px 0;border-bottom:1px solid var(--stone);font-size:15px;color:#5E5750}
+.plan-sheet{display:block;background:#fff;border:1px solid var(--stone);padding:clamp(16px,2.4vw,34px);box-shadow:0 30px 60px -40px rgba(43,41,38,.35);transition:transform .8s var(--ease)}
+.plan-sheet:hover{transform:translateY(-4px)}
+.plan-sheet img{width:100%;height:auto}
+.plan-sheet span{display:block;margin-top:14px;text-align:center;font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:var(--taupe)}
+
 /* video */
 .videos{background:var(--linen)}
 .video-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:clamp(16px,2vw,28px)}
@@ -277,6 +289,7 @@ footer{padding:80px 0 40px}
   .steps{grid-template-columns:1fr}
   .about-grid{grid-template-columns:1fr}
   .creators-grid{grid-template-columns:1fr}
+  .plans-grid{grid-template-columns:1fr}
   .about-img{max-width:none;aspect-ratio:4/4.6}
   .foot-grid{grid-template-columns:1fr}
   .lb-prev,.lb-next{top:auto;bottom:12px;transform:none}
@@ -457,6 +470,30 @@ footer{padding:80px 0 40px}
           <h4>3320 Desert Shade Bnd</h4><p>Leander 78641</p>
         </div>
       </div>
+    </div>
+  </div>
+</section>
+
+<!-- FLOOR PLANS -->
+<section class="plans" id="floor-plans">
+  <div class="wrap">
+    <div class="plans-grid">
+      <div class="plans-copy reveal">
+        <p class="eyebrow">Floor Plans</p>
+        <h2>Every room, <em>measured.</em></h2>
+        <p class="lead">Clean, accurate floor plans that show buyers how the home flows before they ever walk in. Included with every package and ready for Zillow and the MLS.</p>
+        <ul>
+          <li>Room names and dimensions on every space</li>
+          <li>Doors, windows and fireplaces drawn to scale</li>
+          <li>Zillow interactive floor plan, linked to your photos</li>
+          <li>Print-ready file for brochures and open houses</li>
+        </ul>
+        <a href="https://austinhomelens.aryeo.com/portal" target="_blank" rel="noopener" class="btn btn-line">Book a Shoot</a>
+      </div>
+      <a class="plan-sheet reveal" href="images/floor-plan.jpg" target="_blank" rel="noopener">
+        <img loading="lazy" src="images/floor-plan-sm.jpg" srcset="images/floor-plan-sm.jpg 900w, images/floor-plan.jpg 1850w" sizes="(max-width:760px) 100vw, 52vw" width="1850" height="2000" alt="Sample floor plan with measured bedrooms, living room, kitchen and bonus rooms">
+        <span>Sample floor plan · tap to enlarge</span>
+      </a>
     </div>
   </div>
 </section>

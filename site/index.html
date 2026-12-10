@@ -203,6 +203,9 @@ em{font-style:italic;color:var(--taupe)}
 .quote blockquote{font-family:var(--serif);font-size:clamp(21px,1.8vw,25px);line-height:1.45;font-weight:300;font-style:italic}
 .quote blockquote::before{content:"“";display:block;font-size:64px;line-height:.6;color:var(--clay);font-style:normal;margin-bottom:18px}
 .quote cite{display:block;margin-top:26px;font-style:normal;font-size:12px;letter-spacing:.18em;text-transform:uppercase}
+.review-cta{display:flex;justify-content:space-between;align-items:center;gap:24px;flex-wrap:wrap;margin-top:clamp(48px,6vw,80px);padding-top:34px;border-top:1px solid var(--clay)}
+.review-cta p{font-family:var(--serif);font-size:clamp(22px,2vw,28px);font-weight:300}
+.review-cta div{display:flex;gap:28px;align-items:center;flex-wrap:wrap}
 .quote cite span{display:block;color:var(--taupe);margin-top:4px;letter-spacing:.12em;text-transform:none;font-size:14px}
 
 /* pricing */
@@ -647,6 +650,13 @@ footer{padding:80px 0 40px}
         <cite>Jennifer L.<span>Compass Austin</span></cite>
       </div>
     </div>
+    <div class="review-cta reveal">
+      <p>Worked with me? I'd love to hear <em>how it went.</em></p>
+      <div>
+        <a href="review.html" class="btn btn-dark">Leave a Review</a>
+        <a href="/google-review" target="_blank" rel="noopener" class="link">Review us on Google →</a>
+      </div>
+    </div>
   </div>
 </section>
 
@@ -783,6 +793,7 @@ footer{padding:80px 0 40px}
       <div class="foot-col">
         <h5>Contact</h5>
         <a href="mailto:austinhomelens@gmail.com">austinhomelens@gmail.com</a>
+        <a href="review.html">Leave a Review</a>
         <a href="https://www.instagram.com/austinhomelens/" target="_blank" rel="noopener">@austinhomelens</a>
         <a href="https://www.facebook.com/austinhomelens" target="_blank" rel="noopener">Facebook</a>
         <span>Austin, TX &amp; surrounds</span>

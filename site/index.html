@@ -148,6 +148,22 @@ em{font-style:italic;color:var(--taupe)}
 .cert-strip .zmark{width:22px;height:22px;border-radius:50%;background:#006AFF;display:flex;align-items:center;justify-content:center}
 .cert-strip .zmark svg{width:11px;height:11px;fill:none;stroke:#fff;stroke-width:2.6;stroke-linecap:round;stroke-linejoin:round}
 
+/* events */
+.events{background:var(--paper)}
+.events-head{display:grid;grid-template-columns:1fr 1fr;gap:clamp(32px,6vw,96px);align-items:end;margin-bottom:clamp(44px,6vw,72px)}
+.events h2{margin:18px 0 0}
+.events h2 em{color:var(--taupe)}
+.events .lead{margin-bottom:28px}
+.ev-types{display:flex;flex-wrap:wrap;gap:8px 10px;margin-bottom:32px}
+.ev-types span{font-size:11px;letter-spacing:.2em;text-transform:uppercase;padding:9px 14px;border:1px solid var(--stone);color:#5E5750}
+.ev-btns{display:flex;gap:14px;flex-wrap:wrap}
+.ev-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(10px,1.4vw,18px)}
+.ev-grid .g{aspect-ratio:2/3}
+.ev-grid .g:nth-child(3n+2){transform:translateY(clamp(20px,4vw,56px))}
+.ev-grid .g.arch-top img{object-position:center 30%}
+.ev-note{margin-top:clamp(44px,6vw,90px);text-align:center;font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:var(--taupe)}
+.ev-note a{color:var(--ink);border-bottom:1px solid var(--clay)}
+@media (max-width:760px){.events-head{grid-template-columns:1fr}.ev-grid{grid-template-columns:1fr 1fr}.ev-grid .g:nth-child(3n+2){transform:none}.ev-grid .g:nth-child(even){transform:translateY(28px)}}
 .creators{background:var(--stone)}
 .creators-grid{display:grid;grid-template-columns:1.2fr 1fr;gap:clamp(40px,6vw,96px);align-items:center}
 .creators h2{margin:18px 0 24px}
@@ -319,6 +335,7 @@ footer{padding:80px 0 40px}
       <li><a href="#services">Services</a></li>
       <li><a href="#portfolio">Portfolio</a></li>
       <li><a href="#videos">Video</a></li>
+      <li><a href="#events">Events</a></li>
       <li><a href="#pricing">Pricing</a></li>
       <li><a href="#creators">Creators</a></li>
       <li><a href="#about">About</a></li>
@@ -331,6 +348,7 @@ footer{padding:80px 0 40px}
   <a href="#services">Services</a>
   <a href="#portfolio">Portfolio</a>
   <a href="#videos">Video</a>
+  <a href="#events">Events</a>
   <a href="#pricing">Pricing</a>
   <a href="#creators">Creators</a>
   <a href="#about">About</a>
@@ -592,6 +610,31 @@ footer{padding:80px 0 40px}
 </section>
 
 <!-- CREATORS -->
+<section class="events" id="events">
+  <div class="wrap">
+    <div class="events-head reveal">
+      <div>
+        <p class="eyebrow">Events</p>
+        <h2>Your night, <em>beautifully kept.</em></h2>
+      </div>
+      <div>
+        <p class="lead">Holiday parties, launches, brokerage mixers and private celebrations, covered in photo and video with the same eye I bring to every listing. Your gallery is ready to share within 48 hours.</p>
+        <div class="ev-types"><span>Holiday parties</span><span>Brand launches</span><span>Brokerage events</span><span>Birthdays</span><span>Open houses</span></div>
+        <div class="ev-btns"><a href="quote.html?type=event" class="btn btn-dark">Get an Event Quote</a><a href="/candycane" class="btn btn-line">Candy Cane Land</a></div>
+      </div>
+    </div>
+    <div class="ev-grid reveal">
+      <figure class="g arch-top" data-full="images/events/couple-tree.jpg"><img loading="lazy" src="images/events/couple-tree-sm.jpg" style="object-position:center 25%" alt="Couple in red velvet beside a flocked Christmas tree"><figcaption>Candy Cane Land</figcaption></figure>
+      <figure class="g " data-full="images/events/grand-entrance.jpg"><img loading="lazy" src="images/events/grand-entrance-sm.jpg" alt="Guests making a grand entrance through oak doors"><figcaption>Candy Cane Land</figcaption></figure>
+      <figure class="g arch-top" data-full="images/events/ladies-red.jpg"><img loading="lazy" src="images/events/ladies-red-sm.jpg" style="object-position:center 30%" alt="Friends in red gowns on a rooftop terrace at night"><figcaption>Candy Cane Land</figcaption></figure>
+      <figure class="g " data-full="images/events/holiday-spread.jpg"><img loading="lazy" src="images/events/holiday-spread-sm.jpg" alt="Holiday appetizer spread with velvet reindeer"><figcaption>Candy Cane Land</figcaption></figure>
+      <figure class="g arch-top" data-full="images/events/group-lounge.jpg"><img loading="lazy" src="images/events/group-lounge-sm.jpg" style="object-position:center 30%" alt="Guests in red and white posing in the lounge"><figcaption>Candy Cane Land</figcaption></figure>
+      <figure class="g " data-full="images/events/rooftop-crew.jpg"><img loading="lazy" src="images/events/rooftop-crew-sm.jpg" alt="Friends in white suits on the rooftop"><figcaption>Candy Cane Land</figcaption></figure>
+    </div>
+    <p class="ev-note">From <a href="/candycane">Candy Cane Land</a>, Austin · December 2026</p>
+  </div>
+</section>
+
 <section class="creators" id="creators">
   <div class="wrap">
     <div class="creators-grid">
@@ -802,7 +845,7 @@ footer{padding:80px 0 40px}
       </div>
       <div class="foot-col">
         <h5>Explore</h5>
-        <a href="#portfolio">Portfolio</a><a href="#videos">Video</a><a href="#pricing">Pricing</a><a href="#creators">Creators &amp; Brands</a><a href="quote.html">Custom Quote</a><a href="#about">About Tomas</a><a href="https://austinhomelens.aryeo.com/portal" target="_blank" rel="noopener">Client Portal</a>
+        <a href="#portfolio">Portfolio</a><a href="#videos">Video</a><a href="#events">Events</a><a href="#pricing">Pricing</a><a href="#creators">Creators &amp; Brands</a><a href="quote.html">Custom Quote</a><a href="#about">About Tomas</a><a href="https://austinhomelens.aryeo.com/portal" target="_blank" rel="noopener">Client Portal</a>
       </div>
       <div class="foot-col">
         <h5>Contact</h5>

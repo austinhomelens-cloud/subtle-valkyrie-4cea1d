@@ -1,0 +1,83 @@
+<!DOCTYPE html><html><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300;1,400&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+@page{size:11in 8.5in;margin:0}*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Jost,sans-serif;font-weight:300;color:#2B2926;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+.pg{width:11in;height:8.5in;background:#F8F6F2;padding:.45in .55in .4in;display:flex;flex-direction:column;overflow:hidden;page-break-after:always;position:relative}
+.top{display:flex;justify-content:space-between;align-items:center;font-size:7.5pt;letter-spacing:.26em;text-transform:uppercase;color:#857B6F;border-bottom:1px solid #E2DCD2;padding-bottom:.12in}
+.top b{font-weight:400;color:#2B2926;letter-spacing:.3em}
+.ey{font-size:7pt;letter-spacing:.28em;text-transform:uppercase;color:#857B6F;margin-bottom:.1in}
+h1{font-family:'Cormorant Garamond',serif;font-weight:300;font-size:34pt;line-height:1}h1 em{color:#857B6F}
+h4{font-family:'Cormorant Garamond',serif;font-weight:400;font-size:14pt;margin:.08in 0 .02in}
+p{font-size:8.5pt;line-height:1.55;color:#5E5750}
+.row1{display:grid;grid-template-columns:1.35fr 1fr;gap:.3in;margin-top:.2in;height:4.75in;flex:none}
+.hero{background:#fff;border:1px solid #E2DCD2;display:flex;align-items:center;justify-content:center;position:relative}
+.hero img{width:58%;max-height:80%}.hero{min-height:0;overflow:hidden}
+.lab{position:absolute;left:.16in;bottom:.12in;font-size:6.5pt;letter-spacing:.24em;text-transform:uppercase;color:#857B6F}
+.lab.w{color:#BDB2A3}
+.vars{display:grid;grid-template-columns:1fr 1fr;grid-template-rows:repeat(3,minmax(0,1fr));gap:.14in;min-height:0}
+.v{min-height:0;overflow:hidden;position:relative;display:flex;align-items:center;justify-content:center;border:1px solid #E2DCD2;background:#fff}
+.v.d{background:#2B2926;border-color:#2B2926}.v.l{background:#F0ECE5}.v.t{background:#BDB2A3;border-color:#BDB2A3}
+.v img{max-width:80%;max-height:62%}.v.wide{grid-column:span 2}
+.pal{display:grid;grid-template-columns:repeat(6,1fr);gap:.14in;margin-top:auto}
+.chip{height:.62in;border:1px solid #E2DCD2}
+.code{font-size:7.2pt;line-height:1.5;letter-spacing:.04em}.use{font-size:7.2pt;color:#857B6F;margin-top:.03in}
+.g2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:.35in;margin-top:.22in;flex:1;min-height:0}
+.type{border-top:1px solid #2B2926;padding-top:.12in}
+.spec{display:grid;grid-template-columns:1.25in 1fr;gap:.16in;padding:.26in 0;border-bottom:1px solid #E2DCD2;align-items:baseline}
+.spec .k{font-size:7pt;letter-spacing:.22em;text-transform:uppercase;color:#857B6F;line-height:1.5}
+.s1{font-weight:300;font-size:13pt;letter-spacing:.3em;white-space:nowrap}
+.s2{font-family:'Cormorant Garamond',serif;font-weight:300;font-size:26pt;line-height:1.05}.s2 em{color:#857B6F}
+.s3{font-size:10pt;line-height:1.55;color:#5E5750}
+.s4{font-size:7pt;letter-spacing:.24em;white-space:nowrap;text-transform:uppercase;font-weight:400;color:#857B6F}
+.app{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.12in}
+.mk{position:relative;background:#F0ECE5;height:2.1in;display:flex;align-items:center;justify-content:center}
+.mk svg{height:88%}.mk .on{position:absolute}
+.rules{display:grid;grid-template-columns:repeat(3,1fr);gap:.2in;margin-top:.22in}
+.rules div{border-top:1px solid #2B2926;padding-top:.1in}
+.rules b{display:block;font-family:'Cormorant Garamond',serif;font-weight:400;font-size:13pt;color:#2B2926;margin-bottom:.03in}
+.foot{display:flex;justify-content:space-between;font-size:7pt;letter-spacing:.22em;text-transform:uppercase;color:#857B6F;border-top:1px solid #E2DCD2;padding-top:.1in;margin-top:.2in}
+</style></head><body>
+<div class="pg">
+<div class="top"><b>Austin Home Lens</b><span>Brand Guidelines · Logo &amp; Color</span></div>
+<div class="row1">
+<div style="display:grid;grid-template-rows:auto minmax(0,1fr);gap:.14in;min-height:0">
+<div><p class="ey">Identity</p><h1>Calm, warm &amp; <em>light-filled</em></h1></div>
+<div class="hero"><img src="logos/ahl-primary-ink.svg"><span class="lab">Primary logo</span></div>
+</div>
+<div class="vars">
+<div class="v"><img src="logos/ahl-monogram-ink.svg" style="max-height:72%"><span class="lab">Monogram</span></div>
+<div class="v d"><img src="logos/ahl-monogram-white.svg" style="max-height:72%"><span class="lab w">Monogram · reversed</span></div>
+<div class="v wide l"><img src="logos/ahl-horizontal-ink.svg" style="max-width:78%"><span class="lab">Horizontal</span></div>
+<div class="v d"><img src="logos/ahl-primary-white.svg" style="max-width:72%"><span class="lab w">Primary · reversed</span></div>
+<div class="v t"><img src="logos/ahl-wordmark-white.svg" style="max-width:84%"><span class="lab w" style="color:#F8F6F2">Wordmark</span></div>
+</div></div>
+<div class="pal"><div class="sw"><div class="chip" style="background:#2B2926"></div><h4>Ink</h4><p class="code">#2B2926<br>RGB 43 41 38<br>CMYK 0 5 12 83</p><p class="use">Logo, headlines, text</p></div><div class="sw"><div class="chip" style="background:#857B6F"></div><h4>Taupe</h4><p class="code">#857B6F<br>RGB 133 123 111<br>CMYK 0 8 17 48</p><p class="use">Accents, taglines, italics</p></div><div class="sw"><div class="chip" style="background:#BDB2A3"></div><h4>Clay</h4><p class="code">#BDB2A3<br>RGB 189 178 163<br>CMYK 0 6 14 26</p><p class="use">Secondary details</p></div><div class="sw"><div class="chip" style="background:#E2DCD2"></div><h4>Stone</h4><p class="code">#E2DCD2<br>RGB 226 220 210<br>CMYK 0 3 7 11</p><p class="use">Lines & borders</p></div><div class="sw"><div class="chip" style="background:#F0ECE5"></div><h4>Linen</h4><p class="code">#F0ECE5<br>RGB 240 236 229<br>CMYK 0 2 5 6</p><p class="use">Panels & cards</p></div><div class="sw"><div class="chip" style="background:#F8F6F2"></div><h4>Paper</h4><p class="code">#F8F6F2<br>RGB 248 246 242<br>CMYK 0 1 2 3</p><p class="use">Main background</p></div></div>
+</div>
+
+<div class="pg">
+<div class="top"><b>Austin Home Lens</b><span>Brand Guidelines · Type &amp; Apparel</span></div>
+<div class="g2">
+<div class="type"><p class="ey">Typography</p>
+<div class="spec"><span class="k">Logo &amp; wordmark<br>Jost Light</span><span class="s1">AUSTIN HOME LENS</span></div>
+<div class="spec"><span class="k">Headlines<br>Cormorant Garamond</span><span class="s2">Homes, seen the way they <em>feel.</em></span></div>
+<div class="spec"><span class="k">Body text<br>Jost Light</span><span class="s3">Calm, light-filled photography, cinematic video and drone aerials for Austin agents.</span></div>
+<div class="spec" style="border:0"><span class="k">Labels &amp; taglines<br>Jost Regular</span><span class="s4">Real estate photography &amp; film</span></div>
+</div>
+<div><p class="ey">Apparel &amp; merch</p>
+<div class="app">
+<div class="mk"><svg viewBox="0 0 300 300" class="tee"><path d="M100 30 Q150 55 200 30 L262 58 L290 120 L248 136 L238 112 L238 285 L62 285 L62 112 L52 136 L10 120 L38 58 Z" fill="#2B2926" stroke="#00000022" stroke-width="1"/><path d="M118 34 Q150 58 182 34" fill="none" stroke="#00000030" stroke-width="2"/></svg><img class="on" src="logos/ahl-monogram-white.svg" style="width:.36in;top:31%;left:57%"></div>
+<div class="mk"><svg viewBox="0 0 300 300" class="tee"><path d="M100 30 Q150 55 200 30 L262 58 L290 120 L248 136 L238 112 L238 285 L62 285 L62 112 L52 136 L10 120 L38 58 Z" fill="#FFFFFF" stroke="#00000022" stroke-width="1"/><path d="M118 34 Q150 58 182 34" fill="none" stroke="#00000030" stroke-width="2"/></svg><img class="on" src="logos/ahl-monogram-ink.svg" style="width:.36in;top:31%;left:57%"></div>
+<div class="mk"><svg viewBox="0 0 300 300" class="tee"><path d="M105 95 Q105 30 150 30 Q195 30 195 95" fill="none" stroke="#BDB2A3" stroke-width="9"/><path d="M62 92 H238 L248 285 H52 Z" fill="#E2DCD2" stroke="#00000022"/></svg><img class="on" src="logos/ahl-monogram-ink.svg" style="width:.55in;top:47%"></div>
+<div class="mk" style="grid-column:span 3;height:1.6in;background:#2B2926"><img src="logos/ahl-horizontal-white.svg" style="width:52%"><span class="lab w">Back of shirt, banners &amp; vehicle</span></div>
+</div>
+<p style="margin-top:.12in">Use the <b style="font-weight:400;color:#2B2926">monogram</b> on chests, hats and totes, white on dark fabric and ink on light. Save the full logo for backs, signs and print. For embroidery, send the SVG file and use one thread color.</p>
+</div></div>
+<div class="rules">
+<div><b>Give it room</b><p>Keep clear space around the logo at least the width of the “A” in AHL. Don’t crowd it with text or edges.</p></div>
+<div><b>Keep it simple</b><p>Use one color at a time: ink, white or taupe. Never stretch, outline, add shadows or change the font.</p></div>
+<div><b>Mind the size</b><p>Use the full logo no smaller than 1.25 in wide in print. Below that, switch to the monogram (min 0.4 in).</p></div>
+</div>
+<div class="foot"><span>austinhomelens.com</span><span>@austinhomelens</span><span>austinhomelens@gmail.com</span></div>
+</div>
+</body></html>

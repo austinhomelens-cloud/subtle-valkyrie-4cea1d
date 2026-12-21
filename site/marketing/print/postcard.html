@@ -22,16 +22,16 @@ p{font-size:9pt;line-height:1.55;color:#5E5750}
 .zb i{width:15px;height:15px;border-radius:50%;background:#006AFF;color:#fff;font-style:normal;font-size:8pt;display:inline-flex;align-items:center;justify-content:center;letter-spacing:0}
 /* BACK: left message area, right half kept clear for address + postage */
 #back{display:grid;grid-template-columns:4.75in 1fr}
-#back .msg{padding:.5in .3in .42in .5in;display:flex;flex-direction:column;border-right:1px solid #E2DCD2}
-#back h1{font-size:23pt;margin:.06in 0 .1in}
+#back .msg{padding:.4in .3in .36in .45in;display:flex;flex-direction:column;border-right:1px solid #E2DCD2}
+#back h1{font-size:19pt;margin:.04in 0 .08in}
 #back ul{list-style:none;margin:.06in 0 .1in}
-#back li{font-size:8.4pt;color:#5E5750;padding:.05in 0;border-bottom:1px solid #E2DCD2;display:flex;justify-content:space-between}
+#back li{font-size:8pt;color:#5E5750;padding:.035in 0;border-bottom:1px solid #E2DCD2;display:flex;justify-content:space-between}
 #back li b{font-weight:400;color:#2B2926}
 #back .haus{background:#2B2926;color:#F8F6F2;padding:.1in .14in;margin-top:.04in}
 #back .haus .ey{color:#BDB2A3}
 #back .haus p{color:#CFC7BB;font-size:8pt;line-height:1.45;margin-top:.03in}
 #back .cta{margin-top:auto;display:flex;gap:.14in;align-items:center}
-#back .cta img{width:.85in;height:.85in;background:#fff;padding:.04in;border:1px solid #E2DCD2}
+#back .cta img{width:.7in;height:.7in;background:#fff;padding:.04in;border:1px solid #E2DCD2}
 #back .cta div{font-size:7.2pt;letter-spacing:.18em;text-transform:uppercase;line-height:1.8;color:#5E5750}
 #back .cta b{font-weight:400;color:#2B2926}
 #back .addr{position:relative;background:#fff}
@@ -39,6 +39,17 @@ p{font-size:9pt;line-height:1.55;color:#5E5750}
 #back .ret b{font-weight:400;color:#2B2926}
 #back .guide{position:absolute;border:1px dashed #E2DCD2;color:#BDB2A3;font-size:6.5pt;letter-spacing:.2em;text-transform:uppercase;display:flex;align-items:center;justify-content:center}
 body.final #back .guide{display:none}
+
+.offer{border:1px dashed #B8955A;background:#fff;padding:.09in .14in;display:flex;align-items:center;gap:.14in;margin:.02in 0 .1in}
+.offer .big{text-align:center;font-family:'Cormorant Garamond',serif;font-weight:300;font-size:30pt;line-height:1;color:#2B2926;white-space:nowrap}
+.offer .big small{display:block;font-family:Jost,sans-serif;font-size:6pt;letter-spacing:.24em;text-transform:uppercase;color:#857B6F;margin-top:.06in}
+.offer p{font-size:8pt;line-height:1.4;color:#2B2926}.offer p span{display:block;font-size:6.3pt;color:#857B6F;margin-top:.02in}
+.about{display:grid;grid-template-columns:1.2in 1fr;gap:.14in;align-items:center;margin-top:.1in}
+.about .hs{height:1.5in;border-radius:999px 999px 0 0;overflow:hidden}.about .hs img{width:100%;height:100%;object-fit:cover;object-position:center 22%}
+.about h3{font-family:'Cormorant Garamond',serif;font-weight:300;font-size:14pt;line-height:1}.about h3 em{color:#857B6F}
+.about p{font-size:8pt;line-height:1.45;margin-top:.04in}
+.fbadge{margin-top:.2in;background:#2B2926;color:#F8F6F2;padding:.1in .14in;font-size:7pt;letter-spacing:.2em;text-transform:uppercase;line-height:1.6}
+.fbadge b{display:block;font-family:'Cormorant Garamond',serif;font-weight:300;font-size:17pt;letter-spacing:0;text-transform:none}
 </style></head><body>
 <div class="card" id="front">
  <div class="photo"><img src="../photos/kitchen-living.jpg"></div>
@@ -47,6 +58,7 @@ body.final #back .guide{display:none}
   <h1>Your listings, seen the way <em>they feel.</em></h1>
   <p>Real estate photography, cinematic video and drone for Austin agents. Photos back in 6–8 hours.</p>
   <div class="zb"><i>✓</i>Zillow Certified Photographer</div>
+  <div class="fbadge"><b>50% off your first shoot</b>Mention this card when you book</div>
   <div class="bar">Packages from <b>$250</b><br><b>austinhomelens.com/book</b></div>
  </div>
 </div>
@@ -54,15 +66,14 @@ body.final #back .guide{display:none}
  <div class="msg">
   <p class="ey">For your agents</p>
   <h1>One booking, <em>everything a listing needs.</em></h1>
+  <div class="offer"><div class="big">50%<small>Off</small></div><p>Your first booking with Austin Home Lens. Just mention this postcard when you book.<span>New clients only · one per agent · first booking</span></p></div>
   <ul>
    <li><b>Essentials</b> Photos, 3D tour &amp; floor plan · $250</li>
    <li><b>Essentials + Video</b> Cinematic video included · $550</li>
-   <li><b>Video Only</b> Listing video + drone · $350</li>
    <li><b>Add-ons</b> Drone $175 · Headshots $100</li>
-   <li><b>Turnaround</b> Photos 6–8 hrs · Video 24–36 hrs</li>
   </ul>
-  <div class="haus"><span class="ey">AHL Media Haus</span><p>Brokerage events, team photos, agent reels &amp; monthly content plans. Custom quotes at austinhomelens.com/mediahaus.</p></div>
-  <div class="cta"><img src="../qr-links.png"><div><b>Tomas Montano</b><br>austinhomelens@gmail.com<br>@austinhomelens</div></div>
+  <div class="about"><div class="hs"><img src="../../images/tomas.jpg"></div><div><p class="ey" style="margin:0">About me</p><h3>Hi, I'm <em>Tomas.</em></h3><p>I'm an Austin photographer and the founder of Austin Home Lens, a Zillow Certified Photographer and FAA-certified drone pilot. Photos back in 6–8 hours, video in 24–36. Through AHL Media Haus I also shoot brokerage events and agent content.</p></div></div>
+  <div class="cta"><img src="../qr-links.png"><div><b>Tomas Montano</b><br>austinhomelens@gmail.com<br>austinhomelens.com/book · @austinhomelens</div></div>
  </div>
  <div class="addr">
   <div class="ret"><b>Austin Home Lens</b><br>Austin, TX</div>

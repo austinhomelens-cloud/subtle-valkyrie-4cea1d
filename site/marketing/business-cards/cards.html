@@ -1,0 +1,83 @@
+<!DOCTYPE html><html><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+/* 3.5 x 2 in card + 0.125 in bleed each side = 3.75 x 2.25 in */
+@page{size:3.75in 2.25in;margin:0}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Jost,sans-serif;font-weight:300;color:#2B2926;-webkit-print-color-adjust:exact;print-color-adjust:exact;background:#fff}
+.card{width:3.75in;height:2.25in;position:relative;overflow:hidden;page-break-after:always;break-after:page}
+.safe{position:absolute;inset:.25in}
+.ink{background:#2B2926;color:#F8F6F2}
+.paper{background:#F8F6F2}
+.linen{background:#F0ECE5}
+
+/* FRONT */
+.front .safe{display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center}
+.front img{height:.62in;width:auto;margin-bottom:.12in}
+.front .wm{font-size:9.2pt;letter-spacing:.42em;text-transform:uppercase;font-weight:400;padding-left:.42em}
+.front .rule{width:.5in;height:1px;margin:.1in auto}
+.front .div{font-size:5.6pt;letter-spacing:.3em;text-transform:uppercase;padding-left:.3em}
+.ink.front .rule{background:#857B6F}.ink.front .div{color:#BDB2A3}
+.paper.front .rule{background:#BDB2A3}.paper.front .div{color:#857B6F}
+
+/* BACK */
+.back .safe{display:grid;grid-template-columns:1fr auto;grid-template-rows:auto 1fr auto;column-gap:.16in}
+.back .name{grid-column:1/-1;display:flex;justify-content:space-between;align-items:flex-end;border-bottom:1px solid #2B2926;padding-bottom:.06in}
+.back .name h1{font-family:'Cormorant Garamond',serif;font-weight:300;font-size:15pt;line-height:1;letter-spacing:.01em}
+.back .name span{font-size:5.2pt;letter-spacing:.24em;text-transform:uppercase;color:#857B6F;padding-bottom:.02in}
+.back .divs{display:grid;grid-template-columns:1fr 1fr;gap:.12in;padding-top:.1in}
+.back .divs h2{font-size:5.4pt;letter-spacing:.22em;text-transform:uppercase;font-weight:400;margin-bottom:.03in}
+.back .divs h2 em{font-style:normal;color:#857B6F}
+.back .divs p{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:7.6pt;line-height:1.25;color:#5E5750}
+.back .contact{grid-column:1;align-self:end;font-size:6pt;line-height:1.6;color:#5E5750}
+.back .contact b{font-weight:400;color:#2B2926}
+.back .qr{grid-column:2;grid-row:2/4;align-self:end;text-align:center;font-size:4.4pt;letter-spacing:.2em;text-transform:uppercase;color:#857B6F}
+.back .qr img{display:block;width:.56in;height:.56in;background:#fff;padding:.025in;border:1px solid #E2DCD2;margin-bottom:.03in}
+
+/* MEDIA HAUS front variant */
+.mh .safe{display:flex;align-items:center;justify-content:center;gap:.14in}
+.mh img{height:.55in;width:auto}
+.mh .wm2{border-left:1px solid #857B6F;padding-left:.14in;text-align:left}
+.mh .wm2 b{display:block;font-weight:400;font-size:9pt;letter-spacing:.34em;text-transform:uppercase}
+.mh .wm2 span{display:block;font-size:5pt;letter-spacing:.26em;text-transform:uppercase;color:#BDB2A3;margin-top:.05in}
+.mh .tag{position:absolute;left:0;right:0;bottom:.27in;text-align:center;font-size:5pt;letter-spacing:.3em;text-transform:uppercase;color:#857B6F}
+
+/* preview sheet: trim marks */
+body.sheet{background:#E2DCD2;padding:.4in;display:grid;grid-template-columns:repeat(2,3.75in);gap:.35in}
+body.sheet .card{page-break-after:auto;box-shadow:0 18px 40px -22px rgba(43,41,38,.55)}
+body.sheet .card:after{content:"";position:absolute;inset:.125in;outline:1px dashed rgba(184,149,90,.0)}
+body.sheet .lbl{grid-column:1/-1;font-size:9pt;letter-spacing:.24em;text-transform:uppercase;color:#5E5750;margin-top:.05in}
+body:not(.sheet) .lbl{display:none}
+</style></head>
+<body>
+<p class="lbl">Option A · Shared card — Front (ink) &amp; Back</p>
+<div class="card ink front" id="frontInk"><div class="safe">
+  <img src="../../brand/logos/ahl-monogram-cream.svg" alt="">
+  <div class="wm">Austin Home Lens</div>
+  <div class="rule"></div>
+  <div class="div">Real Estate &nbsp;·&nbsp; AHL Media Haus</div>
+</div></div>
+
+<div class="card paper back" id="back"><div class="safe">
+  <div class="name"><h1>Tomas Montano</h1><span>Founder &amp; Photographer</span></div>
+  <div class="divs">
+    <div><h2>Real Estate</h2><p>Listing photo, video, drone, twilight &amp; 3D tours</p></div>
+    <div><h2>AHL <em>Media Haus</em></h2><p>Brand content, reels, events &amp; monthly content plans</p></div>
+  </div>
+  <div class="qr"><img src="../qr-links.png" alt="">Scan me</div>
+  <div class="contact"><b>austinhomelens.com</b><br>austinhomelens@gmail.com<br>@austinhomelens · Austin, TX</div>
+</div></div>
+
+<p class="lbl">Option B · Light front &amp; Media Haus front (pairs with the same back)</p>
+<div class="card paper front" id="frontPaper"><div class="safe">
+  <img src="../../brand/logos/ahl-monogram-ink.svg" alt="">
+  <div class="wm">Austin Home Lens</div>
+  <div class="rule"></div>
+  <div class="div">Real Estate &nbsp;·&nbsp; AHL Media Haus</div>
+</div></div>
+
+<div class="card ink mh" id="frontHaus"><div class="safe">
+  <img src="../../brand/logos/ahl-monogram-cream.svg" alt="">
+  <div class="wm2"><b>AHL Media Haus</b><span>A studio by Austin Home Lens</span></div>
+</div><div class="tag">Brand · Content · Events</div></div>
+</body></html>

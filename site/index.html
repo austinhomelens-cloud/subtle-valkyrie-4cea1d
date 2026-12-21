@@ -286,6 +286,28 @@ footer{padding:80px 0 40px}
 .js .reveal.in{opacity:1;transform:none}
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.js .reveal{opacity:1;transform:none}html{scroll-behavior:auto}}
 
+/* division split */
+.split{padding-top:clamp(70px,9vw,120px)}
+.split-head{text-align:center;max-width:40em;margin:0 auto clamp(40px,5vw,64px)}
+.split-head h2{margin:16px 0 0}.split-head h2 em{color:var(--taupe)}
+.split-grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(18px,3vw,40px)}
+.door{display:flex;flex-direction:column;background:var(--linen);border:1px solid var(--stone);padding:clamp(18px,2.4vw,30px);transition:transform .8s var(--ease),box-shadow .8s var(--ease)}
+.door:hover{transform:translateY(-4px);box-shadow:0 30px 60px -40px rgba(43,41,38,.35)}
+.door .arch{aspect-ratio:4/3.4;margin-bottom:28px}
+.door .arch img{transition:transform 1.4s var(--ease)}.door:hover .arch img{transform:scale(1.03)}
+.door h3{font-family:var(--serif);font-weight:300;font-size:clamp(30px,3vw,42px);line-height:1.05;margin:12px 0 14px}
+.door h3 em{color:var(--taupe)}
+.door p{font-size:15px;line-height:1.7;color:#5E5750;margin-bottom:22px}
+.door ul{list-style:none;display:flex;flex-wrap:wrap;gap:8px;margin-bottom:28px}
+.door li{font-size:10.5px;letter-spacing:.18em;text-transform:uppercase;padding:8px 12px;border:1px solid var(--stone);color:#5E5750;background:var(--paper)}
+.door .link{margin-top:auto;align-self:flex-start}
+.door.haus{background:var(--ink);border-color:var(--ink);color:var(--paper)}
+.door.haus .eyebrow{color:var(--clay)}.door.haus h3 em{color:var(--clay)}
+.door.haus p{color:#CFC7BB}.door.haus li{background:transparent;border-color:rgba(248,246,242,.22);color:#E2DCD2}
+.door.haus .link{color:var(--paper)}
+.nav-links .nav-haus{color:var(--ink);border-bottom:1px solid var(--clay);padding-bottom:3px}
+@media (max-width:760px){.split-grid{grid-template-columns:1fr}}
+
 /* responsive */
 @media (max-width:1024px){
   .nav-links{display:none}
@@ -336,9 +358,8 @@ footer{padding:80px 0 40px}
       <li><a href="#services">Services</a></li>
       <li><a href="#portfolio">Portfolio</a></li>
       <li><a href="#videos">Video</a></li>
-      <li><a href="#events">Events</a></li>
       <li><a href="#pricing">Pricing</a></li>
-      <li><a href="#creators">Creators</a></li>
+      <li><a href="/mediahaus" class="nav-haus">Media Haus</a></li>
       <li><a href="#about">About</a></li>
       <li><a href="https://austinhomelens.aryeo.com/portal" target="_blank" rel="noopener" class="nav-book">Book a Shoot</a></li>
     </ul>
@@ -349,9 +370,8 @@ footer{padding:80px 0 40px}
   <a href="#services">Services</a>
   <a href="#portfolio">Portfolio</a>
   <a href="#videos">Video</a>
-  <a href="#events">Events</a>
   <a href="#pricing">Pricing</a>
-  <a href="#creators">Creators</a>
+  <a href="/mediahaus">AHL Media Haus</a>
   <a href="#about">About</a>
   <a href="https://austinhomelens.aryeo.com/portal" target="_blank" rel="noopener" class="btn btn-dark">Book a Shoot</a>
 </nav>
@@ -393,6 +413,34 @@ footer{padding:80px 0 40px}
   </div>
   <div class="cert-strip"><span class="zmark"><svg viewBox="0 0 16 16"><path d="M3 8.5l3.2 3L13 4.5"/></svg></span>Zillow Certified Photographer · FAA-Certified Drone Pilot</div>
 </div>
+
+<!-- DIVISIONS -->
+<section class="split" id="divisions">
+  <div class="wrap">
+    <div class="split-head reveal">
+      <p class="eyebrow">Two Studios, One Eye</p>
+      <h2>What are we <em>shooting?</em></h2>
+    </div>
+    <div class="split-grid reveal">
+      <a href="#services" class="door">
+        <div class="arch"><img loading="lazy" src="images/arpdale/kitchen-dining-sm.jpg" alt="Bright walnut kitchen and dining room"></div>
+        <p class="eyebrow">Austin Home Lens · Real Estate</p>
+        <h3>Listings, <em>builders &amp; rentals.</em></h3>
+        <p>Photography, cinematic video, drone, twilight, 3D tours and floor plans for agents and builders. Flat-rate packages, booked online, photos back in 6–8 hours.</p>
+        <ul><li>Listing Photos</li><li>Video</li><li>Drone</li><li>3D &amp; Floor Plans</li></ul>
+        <span class="link">Explore Real Estate →</span>
+      </a>
+      <a href="/mediahaus" class="door haus">
+        <div class="arch"><img loading="lazy" src="images/events/ladies-red-sm.jpg" style="object-position:center 30%" alt="Guests in red gowns on a rooftop terrace at night"></div>
+        <p class="eyebrow">AHL Media Haus · Brands &amp; Events</p>
+        <h3>Content for brands, <em>businesses &amp; events.</em></h3>
+        <p>Our content studio. Social content, brand and product shoots, events, creators and monthly content plans for businesses that want to look as good as they are.</p>
+        <ul><li>Brand Content</li><li>Reels &amp; TikTok</li><li>Events</li><li>Monthly Plans</li></ul>
+        <span class="link">Enter AHL Media Haus →</span>
+      </a>
+    </div>
+  </div>
+</section>
 
 <!-- STATEMENT -->
 <section class="statement">
@@ -626,52 +674,6 @@ footer{padding:80px 0 40px}
   </div>
 </section>
 
-<!-- CREATORS -->
-<section class="events" id="events">
-  <div class="wrap">
-    <div class="events-head reveal">
-      <div>
-        <p class="eyebrow">Events</p>
-        <h2>Your night, <em>beautifully kept.</em></h2>
-      </div>
-      <div>
-        <p class="lead">Holiday parties, launches, brokerage mixers and private celebrations, covered in photo and video with the same eye I bring to every listing. Your gallery is ready to share within 48 hours.</p>
-        <div class="ev-types"><span>Holiday parties</span><span>Brand launches</span><span>Brokerage events</span><span>Birthdays</span><span>Open houses</span></div>
-        <div class="ev-btns"><a href="quote.html?type=event" class="btn btn-dark">Get an Event Quote</a><a href="/candycane" class="btn btn-line">Candy Cane Land</a></div>
-      </div>
-    </div>
-    <div class="ev-grid reveal">
-      <figure class="g arch-top" data-full="images/events/couple-tree.jpg"><img loading="lazy" src="images/events/couple-tree-sm.jpg" style="object-position:center 25%" alt="Couple in red velvet beside a flocked Christmas tree"><figcaption>Candy Cane Land</figcaption></figure>
-      <figure class="g " data-full="images/events/grand-entrance.jpg"><img loading="lazy" src="images/events/grand-entrance-sm.jpg" alt="Guests making a grand entrance through oak doors"><figcaption>Candy Cane Land</figcaption></figure>
-      <figure class="g arch-top" data-full="images/events/ladies-red.jpg"><img loading="lazy" src="images/events/ladies-red-sm.jpg" style="object-position:center 30%" alt="Friends in red gowns on a rooftop terrace at night"><figcaption>Candy Cane Land</figcaption></figure>
-      <figure class="g " data-full="images/events/holiday-spread.jpg"><img loading="lazy" src="images/events/holiday-spread-sm.jpg" alt="Holiday appetizer spread with velvet reindeer"><figcaption>Candy Cane Land</figcaption></figure>
-      <figure class="g arch-top" data-full="images/events/group-lounge.jpg"><img loading="lazy" src="images/events/group-lounge-sm.jpg" style="object-position:center 30%" alt="Guests in red and white posing in the lounge"><figcaption>Candy Cane Land</figcaption></figure>
-      <figure class="g " data-full="images/events/rooftop-crew.jpg"><img loading="lazy" src="images/events/rooftop-crew-sm.jpg" alt="Friends in white suits on the rooftop"><figcaption>Candy Cane Land</figcaption></figure>
-    </div>
-    <p class="ev-note">From <a href="/candycane">Candy Cane Land</a>, Austin · December 2026</p>
-  </div>
-</section>
-
-<section class="creators" id="creators">
-  <div class="wrap">
-    <div class="creators-grid">
-      <div class="reveal">
-        <p class="eyebrow">Creators, Influencers &amp; Brands</p>
-        <h2>Not a realtor, but need <em>content made?</em></h2>
-        <p class="lead">Reels, TikToks, YouTube, product shots, events and brand shoots. The same eye for light and detail, pointed at whatever you're building. Tell me what you have in mind and I'll send a custom quote.</p>
-        <a href="quote.html" class="btn btn-dark">Get a Custom Quote →</a>
-      </div>
-      <ul class="reveal">
-        <li>Short-form reels &amp; TikToks <span>Vertical</span></li>
-        <li>Brand &amp; product content <span>Photo + Video</span></li>
-        <li>FPV &amp; drone footage <span>Aerial</span></li>
-        <li>Events &amp; launches <span>Coverage</span></li>
-        <li>Lifestyle &amp; portraits <span>Photo</span></li>
-      </ul>
-    </div>
-  </div>
-</section>
-
 <!-- PROCESS -->
 <section id="process">
   <div class="wrap">
@@ -874,7 +876,7 @@ footer{padding:80px 0 40px}
       </div>
       <div class="foot-col">
         <h5>Explore</h5>
-        <a href="#portfolio">Portfolio</a><a href="#videos">Video</a><a href="#events">Events</a><a href="#pricing">Pricing</a><a href="#creators">Creators &amp; Brands</a><a href="quote.html">Custom Quote</a><a href="#about">About Tomas</a><a href="https://austinhomelens.aryeo.com/portal" target="_blank" rel="noopener">Client Portal</a>
+        <a href="#portfolio">Portfolio</a><a href="#videos">Video</a><a href="#pricing">Pricing</a><a href="/mediahaus">AHL Media Haus</a><a href="/mediahaus#events">Events</a><a href="quote.html">Custom Quote</a><a href="#about">About Tomas</a><a href="https://austinhomelens.aryeo.com/portal" target="_blank" rel="noopener">Client Portal</a>
       </div>
       <div class="foot-col">
         <h5>Contact</h5>

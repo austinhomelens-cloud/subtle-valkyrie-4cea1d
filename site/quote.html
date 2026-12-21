@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Custom Quote for Creators &amp; Brands | Austin Home Lens</title>
+<title>Custom Quote | AHL Media Haus by Austin Home Lens</title>
 <meta name="description" content="Request a custom quote for reels, TikToks, YouTube, product, event and brand content in Austin, TX.">
 <meta name="theme-color" content="#F8F6F2">
 <link rel="icon" href="/favicon.ico" sizes="48x48">
@@ -114,16 +114,17 @@ input:focus,select:focus,textarea:focus{outline:none;border-color:var(--ink)}
 </style>
 </head>
 <body>
-<header class="topbar"><div class="wrap nav-inner"><a href="/" class="wordmark">Austin Home Lens</a><a href="/#creators" class="link">← Back to site</a></div></header>
+<header class="topbar"><div class="wrap nav-inner"><a href="/mediahaus" class="wordmark">AHL Media Haus</a><a href="/mediahaus" class="link">← Back to Media Haus</a></div></header>
 <main>
 <div class="wrap q-wrap">
   <div class="q-hero">
-    <p class="eyebrow">Creators, Influencers &amp; Brands</p>
+    <p class="eyebrow">AHL Media Haus · Brands, Businesses, Events &amp; Creators</p>
     <h1>Let's make <em>something.</em></h1>
     <p class="lead">Tell me what you have in mind. The more detail you share, the more accurate your quote. I'll get back to you within 24 hours.</p>
   </div>
   <form name="creator-quote" method="POST" action="/thanks.html" data-netlify="true" netlify-honeypot="company_website">
     <input type="hidden" name="form-name" value="creator-quote">
+    <input type="hidden" name="plan_interest" id="planInterest" value="">
     <p class="hp"><label>Leave this empty: <input name="company_website"></label></p>
 
     <fieldset>
@@ -189,6 +190,6 @@ input:focus,select:focus,textarea:focus{outline:none;border-color:var(--ink)}
   </form>
 </div>
 </main>
-<script>(function(){if(/[?&]type=event/.test(location.search)){var c=document.querySelector('input[value="Event coverage"]');if(c)c.checked=true;}})();</script>
+<script>(function(){var q=location.search;if(/[?&]type=event/.test(q)){var c=document.querySelector('input[value="Event coverage"]');if(c)c.checked=true;}var m=q.match(/[?&]type=plan-(\w+)/);if(m){var n=m[1].charAt(0).toUpperCase()+m[1].slice(1);document.getElementById('planInterest').value=n+' monthly content plan';var d=document.getElementById('duration');if(d)d.value='Ongoing / monthly';var t=document.getElementById('details')||document.querySelector('textarea');if(t&&!t.value)t.value='Interested in the '+n+' monthly content plan.\n';}})();</script>
 </body>
 </html>

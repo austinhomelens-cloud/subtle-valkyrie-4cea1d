@@ -1,0 +1,47 @@
+<!DOCTYPE html><html><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300&family=Jost:wght@300;400&display=swap" rel="stylesheet">
+<style>
+/* Vistaprint fitted table cover, 6 ft table: full flat layout 130 x 88 in.
+   Columns: side drop 29 | table 72 | side drop 29.  Rows: back drop 29 | top 30 | front drop 29.
+   Front and back drops both carry the logo, each upright when it hangs.
+   Side drops get a small monogram turned to read upright when they hang. */
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:#999;font-family:Jost,sans-serif;font-weight:300}
+#cover{width:130in;height:88in;position:relative;overflow:hidden;background:#2B2926;color:#F8F6F2}
+.p{position:absolute}
+.front{left:29in;top:59in;width:72in;height:29in}
+.back{left:29in;top:0;width:72in;height:29in;transform:rotate(180deg)}
+.mid{position:absolute;top:3.1in;left:0;right:0;text-align:center}
+.mid img{width:23in}
+.line{margin-top:1.1in;font-size:44pt;letter-spacing:.34em;text-transform:uppercase;color:#BDB2A3}
+.line b{font-weight:400;color:#F8F6F2}
+.web{margin-top:.55in;font-family:'Cormorant Garamond',serif;font-style:italic;font-size:64pt;color:#E2DCD2}
+.side{top:29in;width:29in;height:30in;display:flex;align-items:center;justify-content:center}
+.side img{width:9in}
+.left{left:0}.left img{transform:rotate(90deg)}
+.right{left:101in}.right img{transform:rotate(-90deg)}
+/* guides */
+.g{position:absolute;pointer-events:none;border:6px dashed #2a7}
+.final .g{display:none}
+</style></head><body>
+<div id="cover">
+  <div class="p front"><div class="mid">
+    <img src="../../brand/logos/ahl-primary-cream.svg" alt="Austin Home Lens">
+    <div class="line">Photo &nbsp;·&nbsp; Video &nbsp;·&nbsp; Drone &nbsp;·&nbsp; 3D tours &nbsp;·&nbsp; <b>AHL Media Haus</b> content creation</div>
+    <div class="web">austinhomelens.com &nbsp;·&nbsp; @austinhomelens</div>
+  </div></div>
+  <div class="p back"><div class="mid">
+    <img src="../../brand/logos/ahl-primary-cream.svg" alt="Austin Home Lens">
+    <div class="line">Photo &nbsp;·&nbsp; Video &nbsp;·&nbsp; Drone &nbsp;·&nbsp; 3D tours &nbsp;·&nbsp; <b>AHL Media Haus</b> content creation</div>
+    <div class="web">austinhomelens.com &nbsp;·&nbsp; @austinhomelens</div>
+  </div></div>
+  <div class="p side left"><img src="../../brand/logos/ahl-monogram-cream.svg" alt=""></div>
+  <div class="p side right"><img src="../../brand/logos/ahl-monogram-cream.svg" alt=""></div>
+  <!-- panel outlines for checking only -->
+  <div class="g" style="left:29in;top:0;width:72in;height:29in"></div>
+  <div class="g" style="left:29in;top:29in;width:72in;height:30in"></div>
+  <div class="g" style="left:29in;top:59in;width:72in;height:29in"></div>
+  <div class="g" style="left:0;top:29in;width:29in;height:30in"></div>
+  <div class="g" style="left:101in;top:29in;width:29in;height:30in"></div>
+</div>
+</body></html>

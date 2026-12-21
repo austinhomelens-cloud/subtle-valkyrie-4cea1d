@@ -1,0 +1,29 @@
+<!DOCTYPE html><html><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300&family=Jost:wght@300;400&display=swap" rel="stylesheet">
+<style>
+/* Fitted table cover, 6 ft table: front panel 72 x 29 in.
+   + 0.25 in bleed on every side = 72.5 x 29.5 in.
+   Keep-clear: 2 in from sides/top, 3 in from the floor edge. */
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:#999;font-family:Jost,sans-serif;font-weight:300}
+#panel{width:72.5in;height:29.5in;position:relative;overflow:hidden;background:#2B2926;color:#F8F6F2}
+.mid{position:absolute;top:3.3in;left:0;right:0;text-align:center}
+.mid img{width:23in}
+.line{margin-top:1.1in;font-size:44pt;letter-spacing:.34em;text-transform:uppercase;color:#BDB2A3}
+.line b{font-weight:400;color:#F8F6F2}
+.web{margin-top:.55in;font-family:'Cormorant Garamond',serif;font-style:italic;font-size:64pt;color:#E2DCD2}
+.rule{position:absolute;left:4in;right:4in;height:.04in;background:#857B6F;opacity:.6}
+.g{position:absolute;pointer-events:none}
+.trim{inset:.25in;border:4px solid #e33}
+.safe{top:2.25in;left:2.25in;right:2.25in;bottom:3.25in;border:4px dashed #2a7}
+.final .g{display:none}
+</style></head><body>
+<div id="panel">
+  <div class="mid">
+    <img src="../../brand/logos/ahl-primary-cream.svg" alt="Austin Home Lens">
+    <div class="line">Photo &nbsp;·&nbsp; Video &nbsp;·&nbsp; Drone &nbsp;·&nbsp; 3D tours &nbsp;·&nbsp; <b>AHL Media Haus</b> content creation</div>
+    <div class="web">austinhomelens.com &nbsp;·&nbsp; @austinhomelens</div>
+  </div>
+  <div class="g trim"></div><div class="g safe"></div>
+</div>
+</body></html>

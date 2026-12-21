@@ -1,0 +1,76 @@
+<!DOCTYPE html><html><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+/* Retractable banner, AHL Media Haus events.
+   Trim 33 x 81 in + 0.25 in bleed on every side = 33.5 x 81.5 in.
+   Keep-clear: 1 in from sides/top, bottom 6 in sits behind the stand base. */
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:#999;font-family:Jost,sans-serif;font-weight:300;color:#2B2926}
+#banner{width:33.5in;height:81.5in;position:relative;overflow:hidden;background:#F8F6F2}
+.abs{position:absolute;left:0;right:0}
+.ey{font-size:40pt;letter-spacing:.32em;text-transform:uppercase;color:#857B6F;text-align:center}
+h1{font-family:'Cormorant Garamond',serif;font-weight:300;font-size:190pt;line-height:.98;text-align:center;letter-spacing:-.005em}
+h1 em{color:#857B6F}
+/* logo */
+.logo{top:2.6in;text-align:center}.logo img{width:15.5in}
+/* headline */
+.head{top:16in}
+.head .ey{margin-top:.55in}
+/* photos */
+.photos{top:27in;display:flex;justify-content:center;gap:.8in}
+.photos div{width:9.6in;height:17.2in;border-radius:999px 999px 0 0;overflow:hidden}
+.photos img{width:100%;height:100%;object-fit:cover}
+/* services */
+.svc{top:46.4in;text-align:center}
+.svc ul{list-style:none;display:flex;justify-content:center;flex-wrap:wrap;gap:.25in .55in;padding:0 2.2in}
+.svc li{font-size:50pt;letter-spacing:.2em;text-transform:uppercase;color:#2B2926;font-weight:400}
+.svc li+li::before{content:"";}
+.svc .dot{color:#BDB2A3}
+.svc p{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:70pt;color:#5E5750;margin-top:.55in}
+/* dark band */
+.band{top:55.4in;bottom:0;background:#2B2926;color:#F8F6F2}
+.band .in{position:absolute;top:2.4in;left:3in;right:3in;display:flex;align-items:center;gap:1.4in}
+.qr{width:10in;height:10in;background:#F8F6F2;padding:.55in;flex:none}
+.qr img{width:100%;height:100%;display:block}
+.band h2{font-family:'Cormorant Garamond',serif;font-weight:300;font-size:150pt;line-height:1}
+.band h2 em{color:#BDB2A3}
+.band .rule{width:2.4in;height:.05in;background:#857B6F;margin:.7in 0}
+.band .c{font-size:44pt;letter-spacing:.2em;text-transform:uppercase;line-height:1.75}
+.band .c b{font-weight:400}
+.band .by{position:absolute;top:15.2in;left:0;right:0;text-align:center;font-size:36pt;letter-spacing:.34em;text-transform:uppercase;color:#BDB2A3}
+/* guides (hidden in final) */
+.g{position:absolute;pointer-events:none}
+.trim{inset:.25in;border:3px solid #e33}
+.safe{top:1.25in;left:1.25in;right:1.25in;bottom:6.25in;border:3px dashed #2a7}
+.base{left:0;right:0;bottom:0;height:6.25in;background:repeating-linear-gradient(45deg,rgba(220,50,50,.25) 0 .3in,transparent .3in .6in)}
+.final .g{display:none}
+</style></head><body>
+<div id="banner">
+  <div class="abs logo"><img src="../../brand/mediahaus/ahl-mediahaus-primary-ink.svg" alt="AHL Media Haus"></div>
+  <div class="abs head">
+    <h1>Your event,<br><em>beautifully</em> kept.</h1>
+    <div class="ey">Event &amp; brand photography · Austin, TX</div>
+  </div>
+  <div class="abs photos">
+    <div><img src="../../images/events/couple-tree.jpg" style="object-position:40% 40%"></div>
+    <div><img src="../photos/event-lounge.jpg" style="object-position:50% 55%"></div>
+    <div><img src="../../images/events/group-lounge.jpg" style="object-position:50% 40%"></div>
+  </div>
+  <div class="abs svc">
+    <ul><li>Events</li><li class="dot">·</li><li>Brand content</li><li class="dot">·</li><li>Social reels</li><li class="dot">·</li><li>Headshots</li></ul>
+    <p>&amp; real estate photography by Austin Home Lens</p>
+  </div>
+  <div class="abs band">
+    <div class="in">
+      <div class="qr"><img src="../qr-mediahaus.svg" alt=""></div>
+      <div>
+        <h2>Let&rsquo;s plan<br><em>yours.</em></h2>
+        <div class="rule"></div>
+        <div class="c"><b>Scan for a custom quote</b><br>austinhomelens.com/mediahaus<br>@austinhomelens</div>
+      </div>
+    </div>
+    <div class="by">AHL Media Haus · By Austin Home Lens</div>
+  </div>
+  <div class="g trim"></div><div class="g safe"></div><div class="g base"></div>
+</div>
+</body></html>

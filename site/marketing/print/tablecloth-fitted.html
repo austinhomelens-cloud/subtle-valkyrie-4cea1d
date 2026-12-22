@@ -20,6 +20,12 @@ body{background:#999;font-family:Jost,sans-serif;font-weight:300}
 .side img{width:9in}
 .left{left:0}.left img{transform:rotate(90deg)}
 .right{left:101in}.right img{transform:rotate(-90deg)}
+/* transparent front-only versions (logo only, cloth colour shows through) */
+.clear #cover{background:transparent}
+.clear .back,.clear .side{display:none}
+.clear.ink .mid img{content:url(../../brand/logos/ahl-primary-ink.svg)}
+.clear.ink .line,.clear.ink .line b,.clear.ink .web{color:#2B2926}
+.clear.cream .line,.clear.cream .line b,.clear.cream .web{color:#F8F6F2}
 /* guides */
 .g{position:absolute;pointer-events:none;border:6px dashed #2a7}
 .final .g{display:none}

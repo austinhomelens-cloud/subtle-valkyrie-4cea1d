@@ -1,0 +1,17 @@
+*{margin:0;padding:0;box-sizing:border-box}
+body{width:540px;height:960px;background:transparent;position:relative;overflow:hidden;font-family:Jost,sans-serif;font-weight:300;color:#2B2926;text-align:center}
+.ey{font-size:10.5px;letter-spacing:.34em;text-transform:uppercase;color:#857B6F}
+.serif{font-family:'Cormorant Garamond',serif;font-weight:300}
+em{font-style:italic;color:#857B6F}
+.abs{position:absolute;left:0;right:0}
+.rule{position:absolute;left:50%;width:40px;margin-left:-20px;height:1px;background:#BDB2A3}
+/* light text over video */
+.lt{color:#F8F6F2}.lt .ey,.lt em{color:#E2DCD2}
+.shade{position:absolute;left:0;right:0;bottom:0;height:520px;background:linear-gradient(to top,rgba(43,41,38,.85),rgba(43,41,38,.45) 60%,rgba(43,41,38,0))}
+.scrim{position:absolute;inset:0;background:rgba(43,41,38,.62)}
+/* arch window card */
+.hole{position:absolute;left:120px;top:128px;width:300px;height:330px;border-radius:999px 999px 0 0;box-shadow:0 0 0 2000px #F0ECE5}
+.hole-line{position:absolute;left:110px;top:118px;width:320px;height:340px;border-radius:999px 999px 0 0;border:1px solid #BDB2A3;border-bottom:none}
+.list{font-family:'Cormorant Garamond',serif;font-weight:400;font-size:27px;line-height:1.24;color:#2B2926}
+.list span{display:block}
+.foot{position:absolute;bottom:40px;left:0;right:0;font-size:9.5px;letter-spacing:.32em;text-transform:uppercase;color:#857B6F}

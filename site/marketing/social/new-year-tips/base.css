@@ -1,0 +1,16 @@
+*{margin:0;padding:0;box-sizing:border-box}
+body{width:540px;height:960px;background:#F0ECE5;color:#2B2926;font-family:Jost,sans-serif;font-weight:300;text-align:center;position:relative;overflow:hidden}
+.inner{position:absolute;inset:18px;border:1px solid #D6CEC2}
+.logo{position:absolute;top:48px;left:50%;transform:translateX(-50%);width:180px}
+.a{position:absolute;left:46px;right:46px}
+.ey{font-size:9.5px;letter-spacing:.34em;text-transform:uppercase;color:#857B6F}
+h1{font-family:'Cormorant Garamond',serif;font-weight:300;font-size:40px;line-height:1.05}
+h1 em{color:#857B6F}
+.arch{position:absolute;left:50%;transform:translateX(-50%);border-radius:999px 999px 0 0;overflow:hidden;background:#E2DCD2}
+.arch img{width:100%;height:100%;object-fit:cover;filter:saturate(.85) contrast(1.03)}
+.archline{position:absolute;left:50%;transform:translateX(-50%);border:1px solid #BDB2A3;border-bottom:none;border-radius:999px 999px 0 0}
+.rule{position:absolute;left:50%;width:36px;margin-left:-18px;height:1px;background:#BDB2A3}
+.tip{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:19px;color:#5E5750}
+.tip b{font-style:normal;font-family:Jost,sans-serif;font-weight:400;font-size:9.5px;letter-spacing:.3em;text-transform:uppercase;color:#857B6F;display:block;margin-bottom:6px}
+.arrow{font-family:'Cormorant Garamond',serif;font-size:26px;color:#BDB2A3}
+body.guide .zone{outline:2px dashed #c0392b}

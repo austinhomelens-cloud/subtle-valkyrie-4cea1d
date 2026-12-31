@@ -11,3 +11,6 @@
 /book  https://austinhomelens.aryeo.com/portal  301
 /media-haus /mediahaus 301
 /haus /mediahaus 301
+# Business Venmo (separate from personal). Share austinhomelens.com/venmo or /pay
+/venmo  https://venmo.com/code?user_id=4760224493733171655&created=1798744994.384615&printed=1  302
+/pay    https://venmo.com/code?user_id=4760224493733171655&created=1798744994.384615&printed=1  302
